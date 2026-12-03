@@ -42,8 +42,8 @@
       "sha256": "d6e67af69ab3fecd7c4bbe04880765b34d1179fba135f7d412ba18260ccb3065"
     },
     "README.md": {
-      "bytes": 3699,
-      "sha256": "5b229dfc2197658080993d53544caf2219a7b052485c14c79120d15571393b3b"
+      "bytes": 8336,
+      "sha256": "eff6bf59a0f28aef2d655757e018b47f37ebc9f92440bf39f5207f56efd53526"
     },
     "regression/test_ai_tutor_connection_lifecycle.py": {
       "bytes": 9348,
@@ -52,6 +52,26 @@
     "tests/test_recorded_evidence.py": {
       "bytes": 1198,
       "sha256": "9c4bcfe5045065ce1c118fd108aa65771ee3348d04026c79468582017aa39437"
+    },
+    "docs/assets/boundary-matrix-graph.canvas": {
+      "bytes": 8506,
+      "sha256": "1b4a43c6214457be5f14ecf82023d4987e86de35dd6fb8c555c784740615f504"
+    },
+    "docs/assets/boundary-matrix-graph.json": {
+      "bytes": 24761,
+      "sha256": "2748bc358bde30d9da868588b7e573439188f80f8fd55dabd81005e004904f60"
+    },
+    "docs/assets/boundary-matrix-graph.png": {
+      "bytes": 112987,
+      "sha256": "2e9968523cb07619e67fe49558db81b888f41df4314d4295dada2b8284a06182"
+    },
+    "docs/assets/boundary-matrix-graph.svg": {
+      "bytes": 16226,
+      "sha256": "187526a90c6c1ed7c926debfbb3561e83b3d9d7bc833886e1f52c58da3488abf"
+    },
+    "docs/assets/boundary-matrix-graph.zip": {
+      "bytes": 102430,
+      "sha256": "fd8fcd1e13ed9041464f2cf2adec24b205d86790cd2b000806ed9efab99d4e0f"
     }
   },
   "boundary_index": "matrices/boundaries.json"

@@ -15,11 +15,24 @@ This is an application bug, not a demonstrated LangGraph library vulnerability.
 
 | Open | What you will find |
 | --- | --- |
+| [Boundary graph](#boundary-graph) | View the indexed checks and download PNG, SVG or editable Canvas files. |
 | [Flow](#flow) | Follow a chat response from connection setup to cleanup. |
 | [Testing pipeline](#testing-pipeline) | See how the same lifecycle checks were compared before and after the local fix. |
 | [Original tests](regression/test_ai_tutor_connection_lifecycle.py) | Read the lifecycle checks used in the before-and-after comparison. |
 | [Saved observations](evidence/observations.json) · [Before](evidence/red-unit.log) · [After](evidence/green-unit.log) | Compare the recorded cleanup results before and after the local fix. |
 | [GitHub Actions](#github-actions) | Run checks on the saved evidence and test file checksum. |
+
+## Boundary graph
+
+![Boundary matrix graph](docs/assets/boundary-matrix-graph.png)
+
+The graph organizes 11 matrix rows into 2 groups. Colors identify groups, not outcomes. Gray connections show index membership.
+
+Recorded scope only. Follow source rows for evidence, observed outcomes and limitations.
+
+Download: [PNG](docs/assets/boundary-matrix-graph.png?raw=true) · [SVG](docs/assets/boundary-matrix-graph.svg?raw=true) · [Obsidian Canvas](docs/assets/boundary-matrix-graph.canvas?raw=true) · [JSON source](docs/assets/boundary-matrix-graph.json?raw=true) · [All formats ZIP](docs/assets/boundary-matrix-graph.zip?raw=true)
+
+Layout inspired by [Sera5imSec's boundary matrix graph](https://github.com/Sera5imSec/eks-boundary-matrix-ci/blob/main/docs/assets/boundary-matrix-graph.png).
 
 ## Boundaries, tests and evidence
 

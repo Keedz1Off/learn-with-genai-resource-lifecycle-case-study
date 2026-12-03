@@ -1,0 +1,236 @@
+{
+  "nodes": [
+    {
+      "id": "index",
+      "type": "text",
+      "x": 875,
+      "y": 168,
+      "width": 280,
+      "height": 100,
+      "text": "# Learn with GenAI\nSource snapshot `d3831c96c49225155c892f0c84d4a559a0f5c368`"
+    },
+    {
+      "id": "group-HTTP-LIFECYCLE",
+      "type": "text",
+      "x": 540,
+      "y": 817.5,
+      "width": 300,
+      "height": 125,
+      "color": "1",
+      "text": "## HTTP-LIFECYCLE\n2 matrix rows"
+    },
+    {
+      "id": "case-LG-HTTP",
+      "type": "text",
+      "x": 135,
+      "y": 790.0,
+      "width": 400,
+      "height": 115,
+      "color": "1",
+      "text": "### LG-HTTP\nHTTP completion -> SQLite connection / worker lifetime\n\nFinishing the chat must release resources owned by its workflow.\n\n[Source](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)"
+    },
+    {
+      "id": "case-LG-NEXT-REQUEST",
+      "type": "text",
+      "x": 135,
+      "y": 915.0,
+      "width": 400,
+      "height": 115,
+      "color": "1",
+      "text": "### LG-NEXT-REQUEST\nRetained resources -> next ordinary request\n\nThe next ordinary request should still complete in this bounded control.\n\n[Source](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)"
+    },
+    {
+      "id": "group-WORKFLOW-LIFECYCLE",
+      "type": "text",
+      "x": 1170,
+      "y": 817.5,
+      "width": 300,
+      "height": 125,
+      "color": "2",
+      "text": "## WORKFLOW-LIFECYCLE\n9 matrix rows"
+    },
+    {
+      "id": "case-LG-REG-01",
+      "type": "text",
+      "x": 1530,
+      "y": 352.5,
+      "width": 455,
+      "height": 115,
+      "color": "2",
+      "text": "### LG-REG-01\nbuilder error does not allocate connection\n\nA failure before allocation must not create a connection.\n\n[Source](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)"
+    },
+    {
+      "id": "case-LG-REG-02",
+      "type": "text",
+      "x": 1530,
+      "y": 477.5,
+      "width": 455,
+      "height": 115,
+      "color": "2",
+      "text": "### LG-REG-02\ncancellation releases connection\n\nCovered workflow cancellation must release its owned connection.\n\n[Source](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)"
+    },
+    {
+      "id": "case-LG-REG-03",
+      "type": "text",
+      "x": 1530,
+      "y": 602.5,
+      "width": 455,
+      "height": 115,
+      "color": "2",
+      "text": "### LG-REG-03\ncompile error releases allocated connection\n\nGraph compilation failure must release an allocated connection.\n\n[Source](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)"
+    },
+    {
+      "id": "case-LG-REG-04",
+      "type": "text",
+      "x": 1530,
+      "y": 727.5,
+      "width": 455,
+      "height": 115,
+      "color": "2",
+      "text": "### LG-REG-04\nexplicit stream close releases connection\n\nExplicitly closing the stream must release the connection.\n\n[Source](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)"
+    },
+    {
+      "id": "case-LG-REG-05",
+      "type": "text",
+      "x": 1530,
+      "y": 852.5,
+      "width": 455,
+      "height": 115,
+      "color": "2",
+      "text": "### LG-REG-05\ninner stream closes before connection\n\nClose the inner graph iterator before closing its connection.\n\n[Source](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)"
+    },
+    {
+      "id": "case-LG-REG-06",
+      "type": "text",
+      "x": 1530,
+      "y": 977.5,
+      "width": 455,
+      "height": 115,
+      "color": "2",
+      "text": "### LG-REG-06\ninterrupt can resume after connection is closed\n\nReleasing a connection must preserve checkpoint interrupt/resume behavior.\n\n[Source](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)"
+    },
+    {
+      "id": "case-LG-REG-07",
+      "type": "text",
+      "x": 1530,
+      "y": 1102.5,
+      "width": 455,
+      "height": 115,
+      "color": "2",
+      "text": "### LG-REG-07\nnode error releases connection\n\nA node error must release the owned connection.\n\n[Source](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)"
+    },
+    {
+      "id": "case-LG-REG-08",
+      "type": "text",
+      "x": 1530,
+      "y": 1227.5,
+      "width": 455,
+      "height": 115,
+      "color": "2",
+      "text": "### LG-REG-08\nnormal completion releases connection\n\nNormal completion must release the connection.\n\n[Source](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)"
+    },
+    {
+      "id": "case-LG-REG-09",
+      "type": "text",
+      "x": 1530,
+      "y": 1352.5,
+      "width": 455,
+      "height": 115,
+      "color": "2",
+      "text": "### LG-REG-09\nresponse iterator close closes workflow\n\nClosing the response iterator must close its workflow iterator.\n\n[Source](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)"
+    }
+  ],
+  "edges": [
+    {
+      "id": "index-group-HTTP-LIFECYCLE",
+      "fromNode": "index",
+      "fromSide": "bottom",
+      "toNode": "group-HTTP-LIFECYCLE",
+      "toSide": "top"
+    },
+    {
+      "id": "group-HTTP-LIFECYCLE-case-LG-HTTP",
+      "fromNode": "group-HTTP-LIFECYCLE",
+      "fromSide": "left",
+      "toNode": "case-LG-HTTP",
+      "toSide": "left"
+    },
+    {
+      "id": "group-HTTP-LIFECYCLE-case-LG-NEXT-REQUEST",
+      "fromNode": "group-HTTP-LIFECYCLE",
+      "fromSide": "left",
+      "toNode": "case-LG-NEXT-REQUEST",
+      "toSide": "left"
+    },
+    {
+      "id": "index-group-WORKFLOW-LIFECYCLE",
+      "fromNode": "index",
+      "fromSide": "bottom",
+      "toNode": "group-WORKFLOW-LIFECYCLE",
+      "toSide": "top"
+    },
+    {
+      "id": "group-WORKFLOW-LIFECYCLE-case-LG-REG-01",
+      "fromNode": "group-WORKFLOW-LIFECYCLE",
+      "fromSide": "right",
+      "toNode": "case-LG-REG-01",
+      "toSide": "left"
+    },
+    {
+      "id": "group-WORKFLOW-LIFECYCLE-case-LG-REG-02",
+      "fromNode": "group-WORKFLOW-LIFECYCLE",
+      "fromSide": "right",
+      "toNode": "case-LG-REG-02",
+      "toSide": "left"
+    },
+    {
+      "id": "group-WORKFLOW-LIFECYCLE-case-LG-REG-03",
+      "fromNode": "group-WORKFLOW-LIFECYCLE",
+      "fromSide": "right",
+      "toNode": "case-LG-REG-03",
+      "toSide": "left"
+    },
+    {
+      "id": "group-WORKFLOW-LIFECYCLE-case-LG-REG-04",
+      "fromNode": "group-WORKFLOW-LIFECYCLE",
+      "fromSide": "right",
+      "toNode": "case-LG-REG-04",
+      "toSide": "left"
+    },
+    {
+      "id": "group-WORKFLOW-LIFECYCLE-case-LG-REG-05",
+      "fromNode": "group-WORKFLOW-LIFECYCLE",
+      "fromSide": "right",
+      "toNode": "case-LG-REG-05",
+      "toSide": "left"
+    },
+    {
+      "id": "group-WORKFLOW-LIFECYCLE-case-LG-REG-06",
+      "fromNode": "group-WORKFLOW-LIFECYCLE",
+      "fromSide": "right",
+      "toNode": "case-LG-REG-06",
+      "toSide": "left"
+    },
+    {
+      "id": "group-WORKFLOW-LIFECYCLE-case-LG-REG-07",
+      "fromNode": "group-WORKFLOW-LIFECYCLE",
+      "fromSide": "right",
+      "toNode": "case-LG-REG-07",
+      "toSide": "left"
+    },
+    {
+      "id": "group-WORKFLOW-LIFECYCLE-case-LG-REG-08",
+      "fromNode": "group-WORKFLOW-LIFECYCLE",
+      "fromSide": "right",
+      "toNode": "case-LG-REG-08",
+      "toSide": "left"
+    },
+    {
+      "id": "group-WORKFLOW-LIFECYCLE-case-LG-REG-09",
+      "fromNode": "group-WORKFLOW-LIFECYCLE",
+      "fromSide": "right",
+      "toNode": "case-LG-REG-09",
+      "toSide": "left"
+    }
+  ]
+}
