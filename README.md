@@ -1,5 +1,9 @@
 # Learn with GenAI: chat ended, SQLite resources stayed open
 
+<!-- matrixbound-navigation -->
+**[Начать с объяснения](GUIDE.md)** · [Читать матрицы без большого JSON](MATRICES.md) · [Основной метод MatrixBound](https://github.com/Keedz1Off/MatrixBound) · [Контекст для ИИ](AI_CONTEXT.md)
+<!-- /matrixbound-navigation -->
+
 **Status:** application lifecycle bug; local fix verified. Exploitable DoS not established.
 
 The chat endpoint runs a LangGraph workflow with SQLite checkpoints.

@@ -34,16 +34,16 @@
       "sha256": "121405b99f92f1656d0abfc703b6df7227e3612d68b3f2953087a23e968fcafa"
     },
     "matrices/HTTP-LIFECYCLE.json": {
-      "bytes": 4257,
-      "sha256": "9ae6d80b3d2cfa73a1c7a6cffdc575566d979b6442ed918492096903b7d06e5b"
+      "bytes": 4160,
+      "sha256": "a1e505e04146d115e6dac50f4ff1dbfda018e158c56cbe03824e705d8543439a"
     },
     "matrices/WORKFLOW-LIFECYCLE.json": {
-      "bytes": 14134,
-      "sha256": "d6e67af69ab3fecd7c4bbe04880765b34d1179fba135f7d412ba18260ccb3065"
+      "bytes": 13866,
+      "sha256": "f5607ce50e4035fa4d70d6dd3d80722c06da55596440e1f40c8649eb8bdf2f21"
     },
     "README.md": {
-      "bytes": 8336,
-      "sha256": "eff6bf59a0f28aef2d655757e018b47f37ebc9f92440bf39f5207f56efd53526"
+      "bytes": 8670,
+      "sha256": "f660aff3228a7e3d6c1c4b31104df4489d4bb8265772d3af8773629c90e84ecf"
     },
     "regression/test_ai_tutor_connection_lifecycle.py": {
       "bytes": 9348,
@@ -72,7 +72,32 @@
     "docs/assets/boundary-matrix-graph.zip": {
       "bytes": 102430,
       "sha256": "fd8fcd1e13ed9041464f2cf2adec24b205d86790cd2b000806ed9efab99d4e0f"
+    },
+    "GUIDE.md": {
+      "bytes": 3491,
+      "sha256": "a65faf242e40b3dd3dc9210783fd522b52de58b245111d1754468459840cc27a"
+    },
+    "MATRICES.md": {
+      "bytes": 20708,
+      "sha256": "23cd4a7ed76b8e40fa168401bacf87f1bc8a91565a276834265979512f59bb79"
+    },
+    "AI_CONTEXT.md": {
+      "bytes": 1378,
+      "sha256": "f371054ff0d77146b9d15b829b28953fb380861713c3abd90e0868fcbc44f92e"
+    },
+    "AGENTS.md": {
+      "bytes": 587,
+      "sha256": "06a79a5e038721989842c8230afa6f485e36c54354761d342af5c5c071695766"
+    },
+    "scripts/render_matrix_view.py": {
+      "bytes": 7497,
+      "sha256": "b6ff5ed67501354482d1bae593e4f7cce17add94e2ff8bdd79f23b1618f89bd0"
+    },
+    ".github/workflows/checks.yml": {
+      "bytes": 2812,
+      "sha256": "0441db8063d831a1ec54d00834904bd96735b1ba866afd322cc4d22e2470b02b"
     }
   },
-  "boundary_index": "matrices/boundaries.json"
+  "boundary_index": "matrices/boundaries.json",
+  "documentation_updated": "2026-12-04"
 }
