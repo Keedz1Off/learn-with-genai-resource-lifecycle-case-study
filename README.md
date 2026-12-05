@@ -30,7 +30,7 @@ This is an application bug, not a demonstrated LangGraph library vulnerability.
 
 ![Boundary matrix graph](docs/assets/boundary-matrix-graph.png)
 
-The graph organizes 11 matrix rows into 2 groups. Colors identify groups, not outcomes. Gray connections show index membership.
+Green branches are normal scenarios; pink branches are negative scenarios. Colors encode scenario kind, not pass/fail. Dashed / PLANNED branches have no confirmed execution. Outcomes and evidence states are written separately. Sections remain labeled; edges show membership, not runtime calls.
 
 Recorded scope only. Follow source rows for evidence, observed outcomes and limitations.
 
@@ -139,3 +139,13 @@ Read the summary and flow, then choose a JSON matrix above. Expand **Technical d
 Learn with GenAI v0.1.1, 8372d4a; local deterministic model. Independent, AI-assisted work. [File inventory](package-manifest.json).
 
 </details>
+
+<!-- scenario-graph-guide -->
+## Как читать обновлённый граф
+
+Зелёный — обычный сценарий; розовый — отрицательный. Цвет обозначает тип сценария, а не результат. Пунктир / ПЛАН — запуск не подтверждён. Результат и вид подтверждения указаны отдельно; ссылки ведут к исходным строкам и evidence.
+
+[Полный разбор правил и сценариев](GRAPH.md). В Obsidian открой скачанный `.canvas`: узлы можно перемещать без плагинов.
+
+The view may include planned counterparts. Two branches per card do not mean two executed tests; original row counts, measurements and CI scope are unchanged.
+<!-- /scenario-graph-guide -->

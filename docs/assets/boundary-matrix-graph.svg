@@ -1,124 +1,207 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="1650" viewBox="0 0 2100 1650" role="img" aria-labelledby="title desc">
-<title id="title">Boundary matrix graph</title>
-<desc id="desc">Repository-backed groups and their checks. Colors identify groups, not pass or fail.</desc>
-<rect width="100%" height="100%" fill="#0e1726"/>
-<text x="70" y="42" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="46" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">Learn with GenAI / Boundary graph</text>
-<text x="73" y="110" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">2 groups  /  11 matrix rows  /  source d3831c96c4</text>
-<circle cx="1015" cy="213" r="12" fill="#8da0bd" stroke="#8da0bd" stroke-width="2"/>
-<text x="1015" y="170" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">SOURCE INDEX</text>
-<path d="M 1015 213 Q 817.5 547.75 690 882.5" fill="none" stroke="#526681" stroke-width="2"/>
-<path d="M 1015 213 Q 1202.5 547.75 1320 882.5" fill="none" stroke="#526681" stroke-width="2"/>
-<path d="M 690 882.5 Q 345.0 851.25 110 820.0" fill="none" stroke="#60c9eb" stroke-width="1"/>
-<path d="M 690 882.5 Q 345.0 913.75 110 945.0" fill="none" stroke="#60c9eb" stroke-width="1"/>
-<path d="M 1320 882.5 Q 1467.5 632.5 1505 382.5" fill="none" stroke="#76e5b6" stroke-width="1"/>
-<path d="M 1320 882.5 Q 1467.5 695.0 1505 507.5" fill="none" stroke="#76e5b6" stroke-width="1"/>
-<path d="M 1320 882.5 Q 1467.5 757.5 1505 632.5" fill="none" stroke="#76e5b6" stroke-width="1"/>
-<path d="M 1320 882.5 Q 1467.5 820.0 1505 757.5" fill="none" stroke="#76e5b6" stroke-width="1"/>
-<path d="M 1320 882.5 Q 1467.5 882.5 1505 882.5" fill="none" stroke="#76e5b6" stroke-width="1"/>
-<path d="M 1320 882.5 Q 1467.5 945.0 1505 1007.5" fill="none" stroke="#76e5b6" stroke-width="1"/>
-<path d="M 1320 882.5 Q 1467.5 1007.5 1505 1132.5" fill="none" stroke="#76e5b6" stroke-width="1"/>
-<path d="M 1320 882.5 Q 1467.5 1070.0 1505 1257.5" fill="none" stroke="#76e5b6" stroke-width="1"/>
-<path d="M 1320 882.5 Q 1467.5 1132.5 1505 1382.5" fill="none" stroke="#76e5b6" stroke-width="1"/>
-<circle cx="690" cy="882.5" r="30" fill="#0e1726" stroke="#60c9eb" stroke-width="3"/>
-<circle cx="690" cy="882.5" r="9" fill="#60c9eb" stroke="#60c9eb" stroke-width="2"/>
-<text x="690" y="804.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">HTTP-LIFECYCLE</text>
-<text x="690" y="927.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">2 checks</text>
-<circle cx="110" cy="820.0" r="11" fill="#0e1726" stroke="#60c9eb" stroke-width="3"/>
-<circle cx="110" cy="820.0" r="4" fill="#60c9eb" stroke="#60c9eb" stroke-width="2"/>
-<a href="https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json">
-<text x="136" y="792.0" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">LG-HTTP</text>
-</a>
-<a href="https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json">
-<text x="136" y="824.0" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">HTTP completion -&gt; SQLite connection / worker</text>
-</a>
-<a href="https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json">
-<text x="136" y="850.0" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">lifetime</text>
-</a>
-<circle cx="110" cy="945.0" r="11" fill="#0e1726" stroke="#60c9eb" stroke-width="3"/>
-<circle cx="110" cy="945.0" r="4" fill="#60c9eb" stroke="#60c9eb" stroke-width="2"/>
-<a href="https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json">
-<text x="136" y="917.0" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">LG-NEXT-REQUEST</text>
-</a>
-<a href="https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json">
-<text x="136" y="949.0" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Retained resources -&gt; next ordinary request</text>
-</a>
-<circle cx="1320" cy="882.5" r="30" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
-<circle cx="1320" cy="882.5" r="9" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
-<text x="1320" y="804.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">WORKFLOW-LIFECYCLE</text>
-<text x="1320" y="927.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">9 checks</text>
-<circle cx="1505" cy="382.5" r="11" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
-<circle cx="1505" cy="382.5" r="4" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
-<a href="https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json">
-<text x="1531" y="354.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">LG-REG-01</text>
-</a>
-<a href="https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json">
-<text x="1531" y="386.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">builder error does not allocate connection</text>
-</a>
-<circle cx="1505" cy="507.5" r="11" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
-<circle cx="1505" cy="507.5" r="4" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
-<a href="https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json">
-<text x="1531" y="479.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">LG-REG-02</text>
-</a>
-<a href="https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json">
-<text x="1531" y="511.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">cancellation releases connection</text>
-</a>
-<circle cx="1505" cy="632.5" r="11" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
-<circle cx="1505" cy="632.5" r="4" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
-<a href="https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json">
-<text x="1531" y="604.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">LG-REG-03</text>
-</a>
-<a href="https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json">
-<text x="1531" y="636.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">compile error releases allocated connection</text>
-</a>
-<circle cx="1505" cy="757.5" r="11" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
-<circle cx="1505" cy="757.5" r="4" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
-<a href="https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json">
-<text x="1531" y="729.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">LG-REG-04</text>
-</a>
-<a href="https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json">
-<text x="1531" y="761.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">explicit stream close releases connection</text>
-</a>
-<circle cx="1505" cy="882.5" r="11" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
-<circle cx="1505" cy="882.5" r="4" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
-<a href="https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json">
-<text x="1531" y="854.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">LG-REG-05</text>
-</a>
-<a href="https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json">
-<text x="1531" y="886.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">inner stream closes before connection</text>
-</a>
-<circle cx="1505" cy="1007.5" r="11" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
-<circle cx="1505" cy="1007.5" r="4" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
-<a href="https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json">
-<text x="1531" y="979.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">LG-REG-06</text>
-</a>
-<a href="https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json">
-<text x="1531" y="1011.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">interrupt can resume after connection is closed</text>
-</a>
-<circle cx="1505" cy="1132.5" r="11" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
-<circle cx="1505" cy="1132.5" r="4" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
-<a href="https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json">
-<text x="1531" y="1104.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">LG-REG-07</text>
-</a>
-<a href="https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json">
-<text x="1531" y="1136.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">node error releases connection</text>
-</a>
-<circle cx="1505" cy="1257.5" r="11" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
-<circle cx="1505" cy="1257.5" r="4" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
-<a href="https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json">
-<text x="1531" y="1229.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">LG-REG-08</text>
-</a>
-<a href="https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json">
-<text x="1531" y="1261.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">normal completion releases connection</text>
-</a>
-<circle cx="1505" cy="1382.5" r="11" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
-<circle cx="1505" cy="1382.5" r="4" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
-<a href="https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json">
-<text x="1531" y="1354.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">LG-REG-09</text>
-</a>
-<a href="https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json">
-<text x="1531" y="1386.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">response iterator close closes workflow</text>
-</a>
-<path d="M 70 1497 Q 1050.0 1497.0 2030 1497" fill="none" stroke="#526681" stroke-width="1"/>
-<text x="73" y="1515" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Large nodes: groups. Small nodes: indexed checks. Colors identify groups, not pass or fail.</text>
-<text x="73" y="1552" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Recorded scope only. Follow source rows for evidence, observed outcomes and limitations.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="3080" height="2130" viewBox="0 0 3080 2130" role="img"><title>Boundary rules and normal/negative scenarios</title>
+<rect x="0" y="0" width="3080" height="2130" rx="18" fill="#081321"/>
+<text x="45" y="66" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="38" font-weight="700" fill="#edf4ff">Learn with GenAI / Правила и сценарии</text>
+<text x="45" y="109" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="24" font-weight="400" fill="#edf4ff">2 раздела · 11 правил · 22 веток представления (не число выполненных тестов)</text>
+<circle cx="58" cy="149" r="7" fill="#53d9b0" stroke="#53d9b0" stroke-width="3"/>
+<text x="80" y="153" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="23" font-weight="400" fill="#edf4ff">Обычный сценарий</text>
+<circle cx="430" cy="149" r="7" fill="#ef83ae" stroke="#ef83ae" stroke-width="3"/>
+<text x="450" y="153" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="23" font-weight="400" fill="#edf4ff">Отрицательный сценарий</text>
+<text x="950" y="153" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="23" font-weight="400" fill="#a8bbce">Пунктир = ПЛАН. Результат — отдельная подпись.</text>
+<rect x="40" y="220" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
+<text x="64" y="255" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">HTTP-LIFECYCLE</text>
+<text x="64" y="293" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Finishing the chat must release resources owned by its workflow.</text>
+<circle cx="96" cy="440" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
+<text x="66" y="499" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">LG-HTTP</text>
+<text x="66" y="553" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">{&quot;original&quot;: {&quot;requests&quot;: 1,</text>
+<text x="66" y="576" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">&quot;status&quot;: 200,</text>
+<text x="66" y="599" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">&quot;normal_final_response&quot;: true…</text>
+<path d="M120 440 L390 397" fill="none" stroke="#53d9b0" stroke-width="2"/>
+<circle cx="390" cy="397" r="8" fill="#53d9b0" stroke="#53d9b0" stroke-width="3"/>
+<text x="415" y="395" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ЗАПИСАНО</text>
+<text x="415" y="429" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Обычный HTTP-чат завершён; ресурсы</text>
+<text x="415" y="457" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">освобождены</text>
+<text x="415" y="480" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Владеющий ресурсом workflow освобождает ег…</text>
+<path d="M120 440 L390 530" fill="none" stroke="#ef83ae" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="390" cy="530" r="8" fill="#0d1d2e" stroke="#ef83ae" stroke-width="3"/>
+<text x="415" y="528" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ПЛАН · НЕ ПРОВЕРЕНО</text>
+<text x="415" y="562" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Прерывание HTTP-чата до завершения</text>
+<text x="415" y="613" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Владеющий ресурсом workflow освобождает ег…</text>
+<rect x="1040" y="220" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
+<text x="1064" y="255" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">HTTP-LIFECYCLE</text>
+<text x="1064" y="293" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">The next ordinary request should still complete in this bounded control.</text>
+<circle cx="1096" cy="440" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
+<text x="1066" y="499" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">LG-NEXT-REQUEST</text>
+<text x="1066" y="553" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">{&quot;requests&quot;: 2,</text>
+<text x="1066" y="576" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">&quot;both_normal_responses&quot;: true,</text>
+<text x="1066" y="599" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">&quot;first_retained_before_next&quot;…</text>
+<path d="M1120 440 L1390 397" fill="none" stroke="#53d9b0" stroke-width="2"/>
+<circle cx="1390" cy="397" r="8" fill="#53d9b0" stroke="#53d9b0" stroke-width="3"/>
+<text x="1415" y="395" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ЗАПИСАНО</text>
+<text x="1415" y="429" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Два обычных последовательных чата без</text>
+<text x="1415" y="457" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">нагрузки</text>
+<text x="1415" y="480" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Владеющий ресурсом workflow освобождает ег…</text>
+<path d="M1120 440 L1390 530" fill="none" stroke="#ef83ae" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="1390" cy="530" r="8" fill="#0d1d2e" stroke="#ef83ae" stroke-width="3"/>
+<text x="1415" y="528" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ПЛАН · НЕ ПРОВЕРЕНО</text>
+<text x="1415" y="562" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Повторные прерывания запросов</text>
+<text x="1415" y="613" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Владеющий ресурсом workflow освобождает ег…</text>
+<rect x="2040" y="220" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
+<text x="2064" y="255" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">WORKFLOW-LIFECYCLE</text>
+<text x="2064" y="293" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">A failure before allocation must not create a connection.</text>
+<circle cx="2096" cy="440" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
+<text x="2066" y="499" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">LG-REG-01</text>
+<text x="2066" y="553" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">{&quot;original&quot;: &quot;passed&quot;,</text>
+<text x="2066" y="576" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">&quot;local_patch&quot;: &quot;passed&quot;}</text>
+<path d="M2120 440 L2390 397" fill="none" stroke="#53d9b0" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="2390" cy="397" r="8" fill="#0d1d2e" stroke="#53d9b0" stroke-width="3"/>
+<text x="2415" y="395" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ПЛАН · НЕ ПРОВЕРЕНО</text>
+<text x="2415" y="429" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Успешная сборка workflow</text>
+<text x="2415" y="480" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Владеющий ресурсом workflow освобождает ег…</text>
+<path d="M2120 440 L2390 530" fill="none" stroke="#ef83ae" stroke-width="2"/>
+<circle cx="2390" cy="530" r="8" fill="#ef83ae" stroke="#ef83ae" stroke-width="3"/>
+<text x="2415" y="528" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ЗАПИСАНО</text>
+<text x="2415" y="562" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Ошибка builder до выделения соединения</text>
+<text x="2415" y="613" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Владеющий ресурсом workflow освобождает ег…</text>
+<rect x="40" y="660" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
+<text x="64" y="695" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">WORKFLOW-LIFECYCLE</text>
+<text x="64" y="733" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Covered workflow cancellation must release its owned connection.</text>
+<circle cx="96" cy="880" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
+<text x="66" y="939" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">LG-REG-02</text>
+<text x="66" y="993" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">{&quot;original&quot;: &quot;failed&quot;,</text>
+<text x="66" y="1016" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">&quot;local_patch&quot;: &quot;passed&quot;}</text>
+<path d="M120 880 L390 837" fill="none" stroke="#53d9b0" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="390" cy="837" r="8" fill="#0d1d2e" stroke="#53d9b0" stroke-width="3"/>
+<text x="415" y="835" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ПЛАН · НЕ ПРОВЕРЕНО</text>
+<text x="415" y="869" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Обычное завершение workflow</text>
+<text x="415" y="920" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Владеющий ресурсом workflow освобождает ег…</text>
+<path d="M120 880 L390 970" fill="none" stroke="#ef83ae" stroke-width="2"/>
+<circle cx="390" cy="970" r="8" fill="#ef83ae" stroke="#ef83ae" stroke-width="3"/>
+<text x="415" y="968" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ЗАПИСАНО</text>
+<text x="415" y="1002" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Отмена workflow после выделения соединения</text>
+<text x="415" y="1053" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Владеющий ресурсом workflow освобождает ег…</text>
+<rect x="1040" y="660" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
+<text x="1064" y="695" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">WORKFLOW-LIFECYCLE</text>
+<text x="1064" y="733" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Graph compilation failure must release an allocated connection.</text>
+<circle cx="1096" cy="880" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
+<text x="1066" y="939" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">LG-REG-03</text>
+<text x="1066" y="993" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">{&quot;original&quot;: &quot;failed&quot;,</text>
+<text x="1066" y="1016" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">&quot;local_patch&quot;: &quot;passed&quot;}</text>
+<path d="M1120 880 L1390 837" fill="none" stroke="#53d9b0" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="1390" cy="837" r="8" fill="#0d1d2e" stroke="#53d9b0" stroke-width="3"/>
+<text x="1415" y="835" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ПЛАН · НЕ ПРОВЕРЕНО</text>
+<text x="1415" y="869" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Успешная компиляция графа</text>
+<text x="1415" y="920" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Владеющий ресурсом workflow освобождает ег…</text>
+<path d="M1120 880 L1390 970" fill="none" stroke="#ef83ae" stroke-width="2"/>
+<circle cx="1390" cy="970" r="8" fill="#ef83ae" stroke="#ef83ae" stroke-width="3"/>
+<text x="1415" y="968" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ЗАПИСАНО</text>
+<text x="1415" y="1002" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Ошибка компиляции после выделения</text>
+<text x="1415" y="1030" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">соединения</text>
+<text x="1415" y="1053" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Владеющий ресурсом workflow освобождает ег…</text>
+<rect x="2040" y="660" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
+<text x="2064" y="695" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">WORKFLOW-LIFECYCLE</text>
+<text x="2064" y="733" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Explicitly closing the stream must release the connection.</text>
+<circle cx="2096" cy="880" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
+<text x="2066" y="939" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">LG-REG-04</text>
+<text x="2066" y="993" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">{&quot;original&quot;: &quot;failed&quot;,</text>
+<text x="2066" y="1016" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">&quot;local_patch&quot;: &quot;passed&quot;}</text>
+<path d="M2120 880 L2390 837" fill="none" stroke="#53d9b0" stroke-width="2"/>
+<circle cx="2390" cy="837" r="8" fill="#53d9b0" stroke="#53d9b0" stroke-width="3"/>
+<text x="2415" y="835" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ЗАПИСАНО</text>
+<text x="2415" y="869" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Явное закрытие потока освобождает</text>
+<text x="2415" y="897" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">соединение</text>
+<text x="2415" y="920" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Владеющий ресурсом workflow освобождает ег…</text>
+<path d="M2120 880 L2390 970" fill="none" stroke="#ef83ae" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="2390" cy="970" r="8" fill="#0d1d2e" stroke="#ef83ae" stroke-width="3"/>
+<text x="2415" y="968" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ПЛАН · НЕ ПРОВЕРЕНО</text>
+<text x="2415" y="1002" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Исключение при явном закрытии потока</text>
+<text x="2415" y="1053" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Владеющий ресурсом workflow освобождает ег…</text>
+<rect x="40" y="1100" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
+<text x="64" y="1135" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">WORKFLOW-LIFECYCLE</text>
+<text x="64" y="1173" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Close the inner graph iterator before closing its connection.</text>
+<circle cx="96" cy="1320" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
+<text x="66" y="1379" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">LG-REG-05</text>
+<text x="66" y="1433" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">{&quot;original&quot;: &quot;failed&quot;,</text>
+<text x="66" y="1456" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">&quot;local_patch&quot;: &quot;passed&quot;}</text>
+<path d="M120 1320 L390 1277" fill="none" stroke="#53d9b0" stroke-width="2"/>
+<circle cx="390" cy="1277" r="8" fill="#53d9b0" stroke="#53d9b0" stroke-width="3"/>
+<text x="415" y="1275" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ЗАПИСАНО</text>
+<text x="415" y="1309" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Внутренний поток закрыт до соединения</text>
+<text x="415" y="1360" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Владеющий ресурсом workflow освобождает ег…</text>
+<path d="M120 1320 L390 1410" fill="none" stroke="#ef83ae" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="390" cy="1410" r="8" fill="#0d1d2e" stroke="#ef83ae" stroke-width="3"/>
+<text x="415" y="1408" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ПЛАН · НЕ ПРОВЕРЕНО</text>
+<text x="415" y="1442" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Сбой внутреннего закрытия потока</text>
+<text x="415" y="1493" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Владеющий ресурсом workflow освобождает ег…</text>
+<rect x="1040" y="1100" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
+<text x="1064" y="1135" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">WORKFLOW-LIFECYCLE</text>
+<text x="1064" y="1173" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Releasing a connection must preserve checkpoint interrupt/resume behavior.</text>
+<circle cx="1096" cy="1320" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
+<text x="1066" y="1379" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">LG-REG-06</text>
+<text x="1066" y="1433" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">{&quot;original&quot;: &quot;failed&quot;,</text>
+<text x="1066" y="1456" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">&quot;local_patch&quot;: &quot;passed&quot;}</text>
+<path d="M1120 1320 L1390 1277" fill="none" stroke="#53d9b0" stroke-width="2"/>
+<circle cx="1390" cy="1277" r="8" fill="#53d9b0" stroke="#53d9b0" stroke-width="3"/>
+<text x="1415" y="1275" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ЗАПИСАНО</text>
+<text x="1415" y="1309" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Возобновление после контролируемого</text>
+<text x="1415" y="1337" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">interrupt</text>
+<text x="1415" y="1360" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Владеющий ресурсом workflow освобождает ег…</text>
+<path d="M1120 1320 L1390 1410" fill="none" stroke="#ef83ae" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="1390" cy="1410" r="8" fill="#0d1d2e" stroke="#ef83ae" stroke-width="3"/>
+<text x="1415" y="1408" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ПЛАН · НЕ ПРОВЕРЕНО</text>
+<text x="1415" y="1442" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Повторная отмена при возобновлении</text>
+<text x="1415" y="1493" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Владеющий ресурсом workflow освобождает ег…</text>
+<rect x="2040" y="1100" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
+<text x="2064" y="1135" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">WORKFLOW-LIFECYCLE</text>
+<text x="2064" y="1173" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">A node error must release the owned connection.</text>
+<circle cx="2096" cy="1320" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
+<text x="2066" y="1379" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">LG-REG-07</text>
+<text x="2066" y="1433" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">{&quot;original&quot;: &quot;failed&quot;,</text>
+<text x="2066" y="1456" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">&quot;local_patch&quot;: &quot;passed&quot;}</text>
+<path d="M2120 1320 L2390 1277" fill="none" stroke="#53d9b0" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="2390" cy="1277" r="8" fill="#0d1d2e" stroke="#53d9b0" stroke-width="3"/>
+<text x="2415" y="1275" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ПЛАН · НЕ ПРОВЕРЕНО</text>
+<text x="2415" y="1309" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Узел workflow завершился штатно</text>
+<text x="2415" y="1360" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Владеющий ресурсом workflow освобождает ег…</text>
+<path d="M2120 1320 L2390 1410" fill="none" stroke="#ef83ae" stroke-width="2"/>
+<circle cx="2390" cy="1410" r="8" fill="#ef83ae" stroke="#ef83ae" stroke-width="3"/>
+<text x="2415" y="1408" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ЗАПИСАНО</text>
+<text x="2415" y="1442" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Исключение внутри узла workflow</text>
+<text x="2415" y="1493" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Владеющий ресурсом workflow освобождает ег…</text>
+<rect x="40" y="1540" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
+<text x="64" y="1575" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">WORKFLOW-LIFECYCLE</text>
+<text x="64" y="1613" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Normal completion must release the connection.</text>
+<circle cx="96" cy="1760" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
+<text x="66" y="1819" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">LG-REG-08</text>
+<text x="66" y="1873" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">{&quot;original&quot;: &quot;failed&quot;,</text>
+<text x="66" y="1896" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">&quot;local_patch&quot;: &quot;passed&quot;}</text>
+<path d="M120 1760 L390 1717" fill="none" stroke="#53d9b0" stroke-width="2"/>
+<circle cx="390" cy="1717" r="8" fill="#53d9b0" stroke="#53d9b0" stroke-width="3"/>
+<text x="415" y="1715" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ЗАПИСАНО</text>
+<text x="415" y="1749" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Обычное завершение освобождает соединение</text>
+<text x="415" y="1800" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Владеющий ресурсом workflow освобождает ег…</text>
+<path d="M120 1760 L390 1850" fill="none" stroke="#ef83ae" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="390" cy="1850" r="8" fill="#0d1d2e" stroke="#ef83ae" stroke-width="3"/>
+<text x="415" y="1848" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ПЛАН · НЕ ПРОВЕРЕНО</text>
+<text x="415" y="1882" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Отмена на границе нормального завершения</text>
+<text x="415" y="1933" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Владеющий ресурсом workflow освобождает ег…</text>
+<rect x="1040" y="1540" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
+<text x="1064" y="1575" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">WORKFLOW-LIFECYCLE</text>
+<text x="1064" y="1613" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Closing the response iterator must close its workflow iterator.</text>
+<circle cx="1096" cy="1760" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
+<text x="1066" y="1819" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">LG-REG-09</text>
+<text x="1066" y="1873" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">{&quot;original&quot;: &quot;failed&quot;,</text>
+<text x="1066" y="1896" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">&quot;local_patch&quot;: &quot;passed&quot;}</text>
+<path d="M1120 1760 L1390 1717" fill="none" stroke="#53d9b0" stroke-width="2"/>
+<circle cx="1390" cy="1717" r="8" fill="#53d9b0" stroke="#53d9b0" stroke-width="3"/>
+<text x="1415" y="1715" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ЗАПИСАНО</text>
+<text x="1415" y="1749" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Закрытие response iterator закрывает</text>
+<text x="1415" y="1777" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">workflow</text>
+<text x="1415" y="1800" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Владеющий ресурсом workflow освобождает ег…</text>
+<path d="M1120 1760 L1390 1850" fill="none" stroke="#ef83ae" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="1390" cy="1850" r="8" fill="#0d1d2e" stroke="#ef83ae" stroke-width="3"/>
+<text x="1415" y="1848" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ПЛАН · НЕ ПРОВЕРЕНО</text>
+<text x="1415" y="1882" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Ошибка при закрытии response iterator</text>
+<text x="1415" y="1933" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Владеющий ресурсом workflow освобождает ег…</text>
+<text x="45" y="2063" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="23" font-weight="400" fill="#edf4ff">Зелёный / розовый = тип сценария. Цвет не означает PASS / FAIL. Исторические результаты не запускались заново.</text>
+<text x="45" y="2099" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#a8bbce">Полный текст, источники и ограничения: GRAPH.md · Перемещаемые узлы: Obsidian Canvas.</text>
 </svg>
