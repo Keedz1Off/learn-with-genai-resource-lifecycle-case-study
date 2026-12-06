@@ -4,347 +4,340 @@
       "id": "ba29297b6c4f8486",
       "type": "text",
       "x": 0,
-      "y": -390,
-      "width": 1680,
-      "height": 320,
-      "text": "# Learn with GenAI\n\nРаздел → правило → сценарии.\n\n🟢 Обычный сценарий: допустимое действие или штатная работа.\n🩷 Отрицательный: запрещённый ввод, конфликт, отказ или прерывание.\nЦвет — ТИП сценария. Результат и вид подтверждения указаны текстом.\nПЛАН — сценарий предложен, но запуск не подтверждён. ТЕСТ В КОДЕ — наличие теста, не новый запуск.\nКарточки можно двигать; линии показывают принадлежность, а не порядок исполнения."
+      "y": -230,
+      "width": 1700,
+      "height": 170,
+      "text": "# Learn with GenAI / Boundary graph\n\nGreen: normal · Pink: negative · Color is not pass/fail.\nPLANNED: execution unconfirmed. Lines show catalog membership.\nOpen GRAPH.md for the picture; select a scenario to read its source and result."
     },
     {
       "id": "70eb1f53a3f8460b",
       "type": "text",
-      "x": 20,
-      "y": 180,
-      "width": 510,
-      "height": 420,
-      "text": "## LG-HTTP\n\nFinishing the chat must release resources owned by its workflow.\n\n**Результат / запись:**\n{\"original\": {\"requests\": 1, \"status\": 200, \"normal_final_response\": true, \"active_request_tasks\": 0, \"app_close_calls\": 0, \"native_sql_usable\": true, \"worker_alive\": true}, \"local_patch\": {\"requests\": 1, \"status\": 200, \"normal_final_response\": true, \"app_close_counts_before_fixture_cleanup\": [1], \"native_connection_present\": false, \"native_sql_usable\": false, \"worker_alive\": false, \"release_assertion\": true, \"fixture_forced_closes\": 0, \"all_workers_stopped\": true, \"servers_stopped\": true, \"test_data_removed\": true, \"non_fixture_network_attempts\": 0}}\n\n[Исходная строка](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)"
+      "x": 135,
+      "y": 611,
+      "width": 390,
+      "height": 150,
+      "text": "## LG-HTTP\nHTTP-LIFECYCLE\n\nFinishing the chat must release resources owned by its workflow.\n\n[Source](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)",
+      "color": "#62cdeb"
     },
     {
       "id": "31a1ad818905cb51",
       "type": "text",
-      "x": 650,
-      "y": 70,
-      "width": 900,
-      "height": 310,
-      "text": "## ОБЫЧНЫЙ\n**ЗАПИСАНО**\n\nОбычный HTTP-чат завершён; ресурсы освобождены\n\n**Ожидаем:** Владеющий ресурсом workflow освобождает его на указанном выходе.\n\n**Результат:** См. записанный результат правила и исходные ограничения: {\"original\": {\"requests\": 1, \"status\": 200, \"normal_final_response\": true, \"active_request_tasks\": 0, \"app_close_calls\": 0, \"native_sql_usable\": true, \"worker_alive\": true}, \"local_patch\": {\"requests\": 1, \"status\": 200, \"normal_final_response\": true, \"app_close_counts_before_fixture_cleanup\": [1], \"native_connection_present\": false, \"native_sql_usable\": false, \"worker_alive\": false, \"release_assertion\": true, \"fixture_forced_closes\": 0, \"all_workers_stopped\": true, \"servers_stopped\": true, \"test_data_removed\": true, \"non_fixture_network_attempts\": 0}}\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/observations.json#/before_single_http)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/observations.json#/after_single_http)",
+      "x": 600,
+      "y": 436,
+      "width": 390,
+      "height": 170,
+      "text": "**NORMAL · RECORDED**\n\nNormal HTTP chat completes; resources released\n\nExpected: The resource-owning workflow releases it at the specified exit.\n\nResult: Recorded result (see source limits): {\"original\": {\"requests\": 1, \"status\": 200, \"normal_final_response\": true, \"active_request_tasks\": 0, \"app_close_calls\": 0, \"native_sql_usable\": true, \"worker_alive\": true}, \"local_patch\": {\"requests\": 1, \"status\": 200, \"normal_final_response\": true, \"app_close_counts_before_fixture_cleanup\": [1], \"native_connection_present\": false, \"native_sql_usable\": false, \"worker_alive\": false, \"release_assertion\": true, \"fixture_forced_closes\": 0, \"all_workers_stopped\": true, \"servers_stopped\": true, \"test_data_removed\": true, \"non_fixture_network_attempts\": 0}}\n\nRule outcome: {\"original\": {\"requests\": 1, \"status\": 200, \"normal_final_response\": true, \"active_request_tasks\": 0, \"app_close_calls\": 0, \"native_sql_usable\": true, \"worker_alive\": true}, \"local_patch\": {\"requests\": 1, \"status\": 200, \"normal_final_response\": true, \"app_close_counts_before_fixture_cleanup\": [1], \"native_connection_present\": false, \"native_sql_usable\": false, \"worker_alive\": false, \"release_assertion\": true, \"fixture_forced_closes\": 0, \"all_workers_stopped\": true, \"servers_stopped\": true, \"test_data_removed\": true, \"non_fixture_network_attempts\": 0}}\n\nLimits: No real-model, public-deployment or attacker-controlled availability test.\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/observations.json#/before_single_http)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/observations.json#/after_single_http)",
       "color": "#53d9b0"
     },
     {
       "id": "704a9536684274e7",
       "type": "text",
-      "x": 650,
-      "y": 410,
-      "width": 900,
-      "height": 310,
-      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nПрерывание HTTP-чата до завершения\n\n**Ожидаем:** Владеющий ресурсом workflow освобождает его на указанном выходе.\n\n**Результат:** Не запускался; это план проверки.",
+      "x": 600,
+      "y": 836,
+      "width": 390,
+      "height": 170,
+      "text": "**NEGATIVE · PLANNED**\n\nHTTP chat interrupted before completion\n\nExpected: The resource-owning workflow releases it at the specified exit.\n\nResult: Not run; proposed scenario.\n\nRule outcome: {\"original\": {\"requests\": 1, \"status\": 200, \"normal_final_response\": true, \"active_request_tasks\": 0, \"app_close_calls\": 0, \"native_sql_usable\": true, \"worker_alive\": true}, \"local_patch\": {\"requests\": 1, \"status\": 200, \"normal_final_response\": true, \"app_close_counts_before_fixture_cleanup\": [1], \"native_connection_present\": false, \"native_sql_usable\": false, \"worker_alive\": false, \"release_assertion\": true, \"fixture_forced_closes\": 0, \"all_workers_stopped\": true, \"servers_stopped\": true, \"test_data_removed\": true, \"non_fixture_network_attempts\": 0}}\n\nLimits: No real-model, public-deployment or attacker-controlled availability test.",
       "color": "#ef83ae"
     },
     {
       "id": "3ac100381c149ee8",
       "type": "text",
-      "x": 1740,
-      "y": 180,
-      "width": 510,
-      "height": 420,
-      "text": "## LG-NEXT-REQUEST\n\nThe next ordinary request should still complete in this bounded control.\n\n**Результат / запись:**\n{\"requests\": 2, \"both_normal_responses\": true, \"first_retained_before_next\": true, \"retained_connection_counts\": [1, 2], \"retained_sqlite_worker_counts\": [1, 2], \"in_transactions\": [false, false], \"http_connections_after_client_closed\": 0, \"conclusion\": \"No immediate failure of one next ordinary request observed; not a capacity or long-term availability result\"}\n\n[Исходная строка](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)"
+      "x": 1035,
+      "y": 648,
+      "width": 390,
+      "height": 150,
+      "text": "## LG-NEXT-REQUEST\nHTTP-LIFECYCLE\n\nThe next ordinary request should still complete in this bounded control.\n\n[Source](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)",
+      "color": "#62cdeb"
     },
     {
       "id": "106402bb60e9346f",
       "type": "text",
-      "x": 2370,
-      "y": 70,
-      "width": 900,
-      "height": 310,
-      "text": "## ОБЫЧНЫЙ\n**ЗАПИСАНО**\n\nДва обычных последовательных чата без нагрузки\n\n**Ожидаем:** Владеющий ресурсом workflow освобождает его на указанном выходе.\n\n**Результат:** См. записанный результат правила и исходные ограничения: {\"requests\": 2, \"both_normal_responses\": true, \"first_retained_before_next\": true, \"retained_connection_counts\": [1, 2], \"retained_sqlite_worker_counts\": [1, 2], \"in_transactions\": [false, false], \"http_connections_after_client_closed\": 0, \"conclusion\": \"No immediate failure of one next ordinary request observed; not a capacity or long-term availability result\"}\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/observations.json#/unfixed_sequential_control)",
+      "x": 1500,
+      "y": 473,
+      "width": 390,
+      "height": 170,
+      "text": "**NORMAL · RECORDED**\n\nTwo normal sequential chats without load\n\nExpected: The resource-owning workflow releases it at the specified exit.\n\nResult: Recorded result (see source limits): {\"requests\": 2, \"both_normal_responses\": true, \"first_retained_before_next\": true, \"retained_connection_counts\": [1, 2], \"retained_sqlite_worker_counts\": [1, 2], \"in_transactions\": [false, false], \"http_connections_after_client_closed\": 0, \"conclusion\": \"No immediate failure of one next ordinary request observed; not a capacity or long-term availability result\"}\n\nRule outcome: {\"requests\": 2, \"both_normal_responses\": true, \"first_retained_before_next\": true, \"retained_connection_counts\": [1, 2], \"retained_sqlite_worker_counts\": [1, 2], \"in_transactions\": [false, false], \"http_connections_after_client_closed\": 0, \"conclusion\": \"No immediate failure of one next ordinary request observed; not a capacity or long-term availability result\"}\n\nLimits: The count grew to two; no exhaustion threshold or outage was established.\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/observations.json#/unfixed_sequential_control)",
       "color": "#53d9b0"
     },
     {
       "id": "74acc3b9936cae13",
       "type": "text",
-      "x": 2370,
-      "y": 410,
-      "width": 900,
-      "height": 310,
-      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nПовторные прерывания запросов\n\n**Ожидаем:** Владеющий ресурсом workflow освобождает его на указанном выходе.\n\n**Результат:** Не запускался; это план проверки.",
+      "x": 1500,
+      "y": 873,
+      "width": 390,
+      "height": 170,
+      "text": "**NEGATIVE · PLANNED**\n\nRepeated request interruptions\n\nExpected: The resource-owning workflow releases it at the specified exit.\n\nResult: Not run; proposed scenario.\n\nRule outcome: {\"requests\": 2, \"both_normal_responses\": true, \"first_retained_before_next\": true, \"retained_connection_counts\": [1, 2], \"retained_sqlite_worker_counts\": [1, 2], \"in_transactions\": [false, false], \"http_connections_after_client_closed\": 0, \"conclusion\": \"No immediate failure of one next ordinary request observed; not a capacity or long-term availability result\"}\n\nLimits: The count grew to two; no exhaustion threshold or outage was established.",
       "color": "#ef83ae"
-    },
-    {
-      "id": "ccd7c7a795b0c0e7",
-      "type": "group",
-      "x": -30,
-      "y": -15,
-      "width": 3370,
-      "height": 770,
-      "label": "HTTP-LIFECYCLE"
     },
     {
       "id": "ac25c16584db048c",
       "type": "text",
-      "x": 20,
-      "y": 1020,
-      "width": 510,
-      "height": 420,
-      "text": "## LG-REG-01\n\nA failure before allocation must not create a connection.\n\n**Результат / запись:**\n{\"original\": \"passed\", \"local_patch\": \"passed\"}\n\n[Исходная строка](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)"
+      "x": 1935,
+      "y": 601,
+      "width": 390,
+      "height": 150,
+      "text": "## LG-REG-01\nWORKFLOW-LIFECYCLE\n\nA failure before allocation must not create a connection.\n\n[Source](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)",
+      "color": "#ab96ee"
     },
     {
       "id": "92a3518fdc5350de",
       "type": "text",
-      "x": 650,
-      "y": 910,
-      "width": 900,
-      "height": 310,
-      "text": "## ОБЫЧНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nУспешная сборка workflow\n\n**Ожидаем:** Владеющий ресурсом workflow освобождает его на указанном выходе.\n\n**Результат:** Не запускался; это план проверки.",
+      "x": 2400,
+      "y": 426,
+      "width": 390,
+      "height": 170,
+      "text": "**NORMAL · PLANNED**\n\nSuccessful workflow construction\n\nExpected: The resource-owning workflow releases it at the specified exit.\n\nResult: Not run; proposed scenario.\n\nRule outcome: {\"original\": \"passed\", \"local_patch\": \"passed\"}\n\nLimits: Bounded local fixture; individual results do not establish all ASGI disconnect or repeated-cancellation behavior.",
       "color": "#53d9b0"
     },
     {
       "id": "38e309e28911837f",
       "type": "text",
-      "x": 650,
-      "y": 1250,
-      "width": 900,
-      "height": 310,
-      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**ЗАПИСАНО**\n\nОшибка builder до выделения соединения\n\n**Ожидаем:** Владеющий ресурсом workflow освобождает его на указанном выходе.\n\n**Результат:** См. записанный результат правила и исходные ограничения: {\"original\": \"passed\", \"local_patch\": \"passed\"}\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/red-unit.log)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/green-unit.log)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/observations.json#/regression/cases/0)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/changes.patch)",
+      "x": 2400,
+      "y": 826,
+      "width": 390,
+      "height": 170,
+      "text": "**NEGATIVE · RECORDED**\n\nBuilder fails before connection allocation\n\nExpected: The resource-owning workflow releases it at the specified exit.\n\nResult: Recorded result (see source limits): {\"original\": \"passed\", \"local_patch\": \"passed\"}\n\nRule outcome: {\"original\": \"passed\", \"local_patch\": \"passed\"}\n\nLimits: Bounded local fixture; individual results do not establish all ASGI disconnect or repeated-cancellation behavior.\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/red-unit.log)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/green-unit.log)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/observations.json#/regression/cases/0)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/changes.patch)",
       "color": "#ef83ae"
     },
     {
       "id": "8639211d3f92ac14",
       "type": "text",
-      "x": 1740,
-      "y": 1020,
-      "width": 510,
-      "height": 420,
-      "text": "## LG-REG-02\n\nCovered workflow cancellation must release its owned connection.\n\n**Результат / запись:**\n{\"original\": \"failed\", \"local_patch\": \"passed\"}\n\n[Исходная строка](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)"
+      "x": 175,
+      "y": 1249,
+      "width": 390,
+      "height": 150,
+      "text": "## LG-REG-02\nWORKFLOW-LIFECYCLE\n\nCovered workflow cancellation must release its owned connection.\n\n[Source](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)",
+      "color": "#ab96ee"
     },
     {
       "id": "fcc1bda2a2f111d2",
       "type": "text",
-      "x": 2370,
-      "y": 910,
-      "width": 900,
-      "height": 310,
-      "text": "## ОБЫЧНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nОбычное завершение workflow\n\n**Ожидаем:** Владеющий ресурсом workflow освобождает его на указанном выходе.\n\n**Результат:** Не запускался; это план проверки.",
+      "x": 640,
+      "y": 1074,
+      "width": 390,
+      "height": 170,
+      "text": "**NORMAL · PLANNED**\n\nNormal workflow completion\n\nExpected: The resource-owning workflow releases it at the specified exit.\n\nResult: Not run; proposed scenario.\n\nRule outcome: {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\nLimits: Bounded local fixture; individual results do not establish all ASGI disconnect or repeated-cancellation behavior.",
       "color": "#53d9b0"
     },
     {
       "id": "5b90b99ce2e78096",
       "type": "text",
-      "x": 2370,
-      "y": 1250,
-      "width": 900,
-      "height": 310,
-      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**ЗАПИСАНО**\n\nОтмена workflow после выделения соединения\n\n**Ожидаем:** Владеющий ресурсом workflow освобождает его на указанном выходе.\n\n**Результат:** См. записанный результат правила и исходные ограничения: {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/red-unit.log)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/green-unit.log)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/observations.json#/regression/cases/1)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/changes.patch)",
+      "x": 640,
+      "y": 1474,
+      "width": 390,
+      "height": 170,
+      "text": "**NEGATIVE · RECORDED**\n\nWorkflow cancelled after connection allocation\n\nExpected: The resource-owning workflow releases it at the specified exit.\n\nResult: Recorded result (see source limits): {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\nRule outcome: {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\nLimits: Bounded local fixture; individual results do not establish all ASGI disconnect or repeated-cancellation behavior.\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/red-unit.log)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/green-unit.log)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/observations.json#/regression/cases/1)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/changes.patch)",
       "color": "#ef83ae"
     },
     {
       "id": "3e46107c6da8277e",
       "type": "text",
-      "x": 20,
-      "y": 1760,
-      "width": 510,
-      "height": 420,
-      "text": "## LG-REG-03\n\nGraph compilation failure must release an allocated connection.\n\n**Результат / запись:**\n{\"original\": \"failed\", \"local_patch\": \"passed\"}\n\n[Исходная строка](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)"
+      "x": 1075,
+      "y": 1301,
+      "width": 390,
+      "height": 150,
+      "text": "## LG-REG-03\nWORKFLOW-LIFECYCLE\n\nGraph compilation failure must release an allocated connection.\n\n[Source](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)",
+      "color": "#ab96ee"
     },
     {
       "id": "08ca552c8d14cc6d",
       "type": "text",
-      "x": 650,
-      "y": 1650,
-      "width": 900,
-      "height": 310,
-      "text": "## ОБЫЧНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nУспешная компиляция графа\n\n**Ожидаем:** Владеющий ресурсом workflow освобождает его на указанном выходе.\n\n**Результат:** Не запускался; это план проверки.",
+      "x": 1540,
+      "y": 1126,
+      "width": 390,
+      "height": 170,
+      "text": "**NORMAL · PLANNED**\n\nSuccessful graph compilation\n\nExpected: The resource-owning workflow releases it at the specified exit.\n\nResult: Not run; proposed scenario.\n\nRule outcome: {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\nLimits: Bounded local fixture; individual results do not establish all ASGI disconnect or repeated-cancellation behavior.",
       "color": "#53d9b0"
     },
     {
       "id": "7c554b769ee0b792",
       "type": "text",
-      "x": 650,
-      "y": 1990,
-      "width": 900,
-      "height": 310,
-      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**ЗАПИСАНО**\n\nОшибка компиляции после выделения соединения\n\n**Ожидаем:** Владеющий ресурсом workflow освобождает его на указанном выходе.\n\n**Результат:** См. записанный результат правила и исходные ограничения: {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/red-unit.log)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/green-unit.log)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/observations.json#/regression/cases/2)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/changes.patch)",
+      "x": 1540,
+      "y": 1526,
+      "width": 390,
+      "height": 170,
+      "text": "**NEGATIVE · RECORDED**\n\nCompilation fails after connection allocation\n\nExpected: The resource-owning workflow releases it at the specified exit.\n\nResult: Recorded result (see source limits): {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\nRule outcome: {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\nLimits: Bounded local fixture; individual results do not establish all ASGI disconnect or repeated-cancellation behavior.\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/red-unit.log)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/green-unit.log)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/observations.json#/regression/cases/2)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/changes.patch)",
       "color": "#ef83ae"
     },
     {
       "id": "7ebb1859891745d4",
       "type": "text",
-      "x": 1740,
-      "y": 1760,
-      "width": 510,
-      "height": 420,
-      "text": "## LG-REG-04\n\nExplicitly closing the stream must release the connection.\n\n**Результат / запись:**\n{\"original\": \"failed\", \"local_patch\": \"passed\"}\n\n[Исходная строка](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)"
+      "x": 1975,
+      "y": 1312,
+      "width": 390,
+      "height": 150,
+      "text": "## LG-REG-04\nWORKFLOW-LIFECYCLE\n\nExplicitly closing the stream must release the connection.\n\n[Source](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)",
+      "color": "#ab96ee"
     },
     {
       "id": "13591c7b05825d41",
       "type": "text",
-      "x": 2370,
-      "y": 1650,
-      "width": 900,
-      "height": 310,
-      "text": "## ОБЫЧНЫЙ\n**ЗАПИСАНО**\n\nЯвное закрытие потока освобождает соединение\n\n**Ожидаем:** Владеющий ресурсом workflow освобождает его на указанном выходе.\n\n**Результат:** См. записанный результат правила и исходные ограничения: {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/red-unit.log)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/green-unit.log)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/observations.json#/regression/cases/3)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/changes.patch)",
+      "x": 2440,
+      "y": 1137,
+      "width": 390,
+      "height": 170,
+      "text": "**NORMAL · RECORDED**\n\nExplicit stream close releases connection\n\nExpected: The resource-owning workflow releases it at the specified exit.\n\nResult: Recorded result (see source limits): {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\nRule outcome: {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\nLimits: Bounded local fixture; individual results do not establish all ASGI disconnect or repeated-cancellation behavior.\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/red-unit.log)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/green-unit.log)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/observations.json#/regression/cases/3)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/changes.patch)",
       "color": "#53d9b0"
     },
     {
       "id": "f33f07f0bfdb1ee7",
       "type": "text",
-      "x": 2370,
-      "y": 1990,
-      "width": 900,
-      "height": 310,
-      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nИсключение при явном закрытии потока\n\n**Ожидаем:** Владеющий ресурсом workflow освобождает его на указанном выходе.\n\n**Результат:** Не запускался; это план проверки.",
+      "x": 2440,
+      "y": 1537,
+      "width": 390,
+      "height": 170,
+      "text": "**NEGATIVE · PLANNED**\n\nException during explicit stream close\n\nExpected: The resource-owning workflow releases it at the specified exit.\n\nResult: Not run; proposed scenario.\n\nRule outcome: {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\nLimits: Bounded local fixture; individual results do not establish all ASGI disconnect or repeated-cancellation behavior.",
       "color": "#ef83ae"
     },
     {
       "id": "72c85bb4ef5b812e",
       "type": "text",
-      "x": 20,
-      "y": 2500,
-      "width": 510,
-      "height": 420,
-      "text": "## LG-REG-05\n\nClose the inner graph iterator before closing its connection.\n\n**Результат / запись:**\n{\"original\": \"failed\", \"local_patch\": \"passed\"}\n\n[Исходная строка](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)"
+      "x": 135,
+      "y": 1929,
+      "width": 390,
+      "height": 150,
+      "text": "## LG-REG-05\nWORKFLOW-LIFECYCLE\n\nClose the inner graph iterator before closing its connection.\n\n[Source](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)",
+      "color": "#ab96ee"
     },
     {
       "id": "156e25eef6ac64bc",
       "type": "text",
-      "x": 650,
-      "y": 2390,
-      "width": 900,
-      "height": 310,
-      "text": "## ОБЫЧНЫЙ\n**ЗАПИСАНО**\n\nВнутренний поток закрыт до соединения\n\n**Ожидаем:** Владеющий ресурсом workflow освобождает его на указанном выходе.\n\n**Результат:** См. записанный результат правила и исходные ограничения: {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/red-unit.log)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/green-unit.log)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/observations.json#/regression/cases/4)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/changes.patch)",
+      "x": 600,
+      "y": 1754,
+      "width": 390,
+      "height": 170,
+      "text": "**NORMAL · RECORDED**\n\nInner stream closes before the connection\n\nExpected: The resource-owning workflow releases it at the specified exit.\n\nResult: Recorded result (see source limits): {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\nRule outcome: {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\nLimits: Bounded local fixture; individual results do not establish all ASGI disconnect or repeated-cancellation behavior.\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/red-unit.log)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/green-unit.log)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/observations.json#/regression/cases/4)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/changes.patch)",
       "color": "#53d9b0"
     },
     {
       "id": "a58d7b35772efcf9",
       "type": "text",
-      "x": 650,
-      "y": 2730,
-      "width": 900,
-      "height": 310,
-      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nСбой внутреннего закрытия потока\n\n**Ожидаем:** Владеющий ресурсом workflow освобождает его на указанном выходе.\n\n**Результат:** Не запускался; это план проверки.",
+      "x": 600,
+      "y": 2154,
+      "width": 390,
+      "height": 170,
+      "text": "**NEGATIVE · PLANNED**\n\nInner stream close fails\n\nExpected: The resource-owning workflow releases it at the specified exit.\n\nResult: Not run; proposed scenario.\n\nRule outcome: {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\nLimits: Bounded local fixture; individual results do not establish all ASGI disconnect or repeated-cancellation behavior.",
       "color": "#ef83ae"
     },
     {
       "id": "4640350a5ee306ee",
       "type": "text",
-      "x": 1740,
-      "y": 2500,
-      "width": 510,
-      "height": 420,
-      "text": "## LG-REG-06\n\nReleasing a connection must preserve checkpoint interrupt/resume behavior.\n\n**Результат / запись:**\n{\"original\": \"failed\", \"local_patch\": \"passed\"}\n\n[Исходная строка](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)"
+      "x": 1035,
+      "y": 1933,
+      "width": 390,
+      "height": 150,
+      "text": "## LG-REG-06\nWORKFLOW-LIFECYCLE\n\nReleasing a connection must preserve checkpoint interrupt/resume behavior.\n\n[Source](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)",
+      "color": "#ab96ee"
     },
     {
       "id": "24c1a3e097732608",
       "type": "text",
-      "x": 2370,
-      "y": 2390,
-      "width": 900,
-      "height": 310,
-      "text": "## ОБЫЧНЫЙ\n**ЗАПИСАНО**\n\nВозобновление после контролируемого interrupt\n\n**Ожидаем:** Владеющий ресурсом workflow освобождает его на указанном выходе.\n\n**Результат:** См. записанный результат правила и исходные ограничения: {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/red-unit.log)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/green-unit.log)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/observations.json#/regression/cases/5)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/changes.patch)",
+      "x": 1500,
+      "y": 1758,
+      "width": 390,
+      "height": 170,
+      "text": "**NORMAL · RECORDED**\n\nResume after controlled interruption\n\nExpected: The resource-owning workflow releases it at the specified exit.\n\nResult: Recorded result (see source limits): {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\nRule outcome: {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\nLimits: Bounded local fixture; individual results do not establish all ASGI disconnect or repeated-cancellation behavior.\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/red-unit.log)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/green-unit.log)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/observations.json#/regression/cases/5)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/changes.patch)",
       "color": "#53d9b0"
     },
     {
       "id": "7033259ed3d670a9",
       "type": "text",
-      "x": 2370,
-      "y": 2730,
-      "width": 900,
-      "height": 310,
-      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nПовторная отмена при возобновлении\n\n**Ожидаем:** Владеющий ресурсом workflow освобождает его на указанном выходе.\n\n**Результат:** Не запускался; это план проверки.",
+      "x": 1500,
+      "y": 2158,
+      "width": 390,
+      "height": 170,
+      "text": "**NEGATIVE · PLANNED**\n\nRepeated cancellation during resume\n\nExpected: The resource-owning workflow releases it at the specified exit.\n\nResult: Not run; proposed scenario.\n\nRule outcome: {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\nLimits: Bounded local fixture; individual results do not establish all ASGI disconnect or repeated-cancellation behavior.",
       "color": "#ef83ae"
     },
     {
       "id": "e7c5f10b9ac801df",
       "type": "text",
-      "x": 20,
-      "y": 3240,
-      "width": 510,
-      "height": 420,
-      "text": "## LG-REG-07\n\nA node error must release the owned connection.\n\n**Результат / запись:**\n{\"original\": \"failed\", \"local_patch\": \"passed\"}\n\n[Исходная строка](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)"
+      "x": 1935,
+      "y": 1987,
+      "width": 390,
+      "height": 150,
+      "text": "## LG-REG-07\nWORKFLOW-LIFECYCLE\n\nA node error must release the owned connection.\n\n[Source](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)",
+      "color": "#ab96ee"
     },
     {
       "id": "6876646221d2c188",
       "type": "text",
-      "x": 650,
-      "y": 3130,
-      "width": 900,
-      "height": 310,
-      "text": "## ОБЫЧНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nУзел workflow завершился штатно\n\n**Ожидаем:** Владеющий ресурсом workflow освобождает его на указанном выходе.\n\n**Результат:** Не запускался; это план проверки.",
+      "x": 2400,
+      "y": 1812,
+      "width": 390,
+      "height": 170,
+      "text": "**NORMAL · PLANNED**\n\nWorkflow node completes normally\n\nExpected: The resource-owning workflow releases it at the specified exit.\n\nResult: Not run; proposed scenario.\n\nRule outcome: {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\nLimits: Bounded local fixture; individual results do not establish all ASGI disconnect or repeated-cancellation behavior.",
       "color": "#53d9b0"
     },
     {
       "id": "5fd16a7093670f88",
       "type": "text",
-      "x": 650,
-      "y": 3470,
-      "width": 900,
-      "height": 310,
-      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**ЗАПИСАНО**\n\nИсключение внутри узла workflow\n\n**Ожидаем:** Владеющий ресурсом workflow освобождает его на указанном выходе.\n\n**Результат:** См. записанный результат правила и исходные ограничения: {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/red-unit.log)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/green-unit.log)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/observations.json#/regression/cases/6)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/changes.patch)",
+      "x": 2400,
+      "y": 2212,
+      "width": 390,
+      "height": 170,
+      "text": "**NEGATIVE · RECORDED**\n\nException inside a workflow node\n\nExpected: The resource-owning workflow releases it at the specified exit.\n\nResult: Recorded result (see source limits): {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\nRule outcome: {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\nLimits: Bounded local fixture; individual results do not establish all ASGI disconnect or repeated-cancellation behavior.\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/red-unit.log)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/green-unit.log)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/observations.json#/regression/cases/6)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/changes.patch)",
       "color": "#ef83ae"
     },
     {
       "id": "9c2809d10e320a52",
       "type": "text",
-      "x": 1740,
-      "y": 3240,
-      "width": 510,
-      "height": 420,
-      "text": "## LG-REG-08\n\nNormal completion must release the connection.\n\n**Результат / запись:**\n{\"original\": \"failed\", \"local_patch\": \"passed\"}\n\n[Исходная строка](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)"
+      "x": 175,
+      "y": 2641,
+      "width": 390,
+      "height": 150,
+      "text": "## LG-REG-08\nWORKFLOW-LIFECYCLE\n\nNormal completion must release the connection.\n\n[Source](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)",
+      "color": "#ab96ee"
     },
     {
       "id": "07d353b69123b8f1",
       "type": "text",
-      "x": 2370,
-      "y": 3130,
-      "width": 900,
-      "height": 310,
-      "text": "## ОБЫЧНЫЙ\n**ЗАПИСАНО**\n\nОбычное завершение освобождает соединение\n\n**Ожидаем:** Владеющий ресурсом workflow освобождает его на указанном выходе.\n\n**Результат:** См. записанный результат правила и исходные ограничения: {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/red-unit.log)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/green-unit.log)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/observations.json#/regression/cases/7)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/changes.patch)",
+      "x": 640,
+      "y": 2466,
+      "width": 390,
+      "height": 170,
+      "text": "**NORMAL · RECORDED**\n\nNormal completion releases connection\n\nExpected: The resource-owning workflow releases it at the specified exit.\n\nResult: Recorded result (see source limits): {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\nRule outcome: {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\nLimits: Bounded local fixture; individual results do not establish all ASGI disconnect or repeated-cancellation behavior.\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/red-unit.log)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/green-unit.log)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/observations.json#/regression/cases/7)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/changes.patch)",
       "color": "#53d9b0"
     },
     {
       "id": "1b1b1bfdd5a401a5",
       "type": "text",
-      "x": 2370,
-      "y": 3470,
-      "width": 900,
-      "height": 310,
-      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nОтмена на границе нормального завершения\n\n**Ожидаем:** Владеющий ресурсом workflow освобождает его на указанном выходе.\n\n**Результат:** Не запускался; это план проверки.",
+      "x": 640,
+      "y": 2866,
+      "width": 390,
+      "height": 170,
+      "text": "**NEGATIVE · PLANNED**\n\nCancellation at the normal completion boundary\n\nExpected: The resource-owning workflow releases it at the specified exit.\n\nResult: Not run; proposed scenario.\n\nRule outcome: {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\nLimits: Bounded local fixture; individual results do not establish all ASGI disconnect or repeated-cancellation behavior.",
       "color": "#ef83ae"
     },
     {
       "id": "94b252365e2741f4",
       "type": "text",
-      "x": 20,
-      "y": 3980,
-      "width": 510,
-      "height": 420,
-      "text": "## LG-REG-09\n\nClosing the response iterator must close its workflow iterator.\n\n**Результат / запись:**\n{\"original\": \"failed\", \"local_patch\": \"passed\"}\n\n[Исходная строка](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)"
+      "x": 1075,
+      "y": 2592,
+      "width": 390,
+      "height": 150,
+      "text": "## LG-REG-09\nWORKFLOW-LIFECYCLE\n\nClosing the response iterator must close its workflow iterator.\n\n[Source](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/d3831c96c49225155c892f0c84d4a559a0f5c368/matrices/boundaries.json)",
+      "color": "#ab96ee"
     },
     {
       "id": "741ef4029a68d61e",
       "type": "text",
-      "x": 650,
-      "y": 3870,
-      "width": 900,
-      "height": 310,
-      "text": "## ОБЫЧНЫЙ\n**ЗАПИСАНО**\n\nЗакрытие response iterator закрывает workflow\n\n**Ожидаем:** Владеющий ресурсом workflow освобождает его на указанном выходе.\n\n**Результат:** См. записанный результат правила и исходные ограничения: {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/red-unit.log)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/green-unit.log)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/observations.json#/regression/cases/8)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/changes.patch)",
+      "x": 1540,
+      "y": 2417,
+      "width": 390,
+      "height": 170,
+      "text": "**NORMAL · RECORDED**\n\nResponse iterator close closes the workflow\n\nExpected: The resource-owning workflow releases it at the specified exit.\n\nResult: Recorded result (see source limits): {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\nRule outcome: {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\nLimits: Bounded local fixture; individual results do not establish all ASGI disconnect or repeated-cancellation behavior.\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/red-unit.log)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/green-unit.log)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/evidence/observations.json#/regression/cases/8)\n\n[Evidence](https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/changes.patch)",
       "color": "#53d9b0"
     },
     {
       "id": "6ada8d8853d3a528",
       "type": "text",
-      "x": 650,
-      "y": 4210,
-      "width": 900,
-      "height": 310,
-      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nОшибка при закрытии response iterator\n\n**Ожидаем:** Владеющий ресурсом workflow освобождает его на указанном выходе.\n\n**Результат:** Не запускался; это план проверки.",
+      "x": 1540,
+      "y": 2817,
+      "width": 390,
+      "height": 170,
+      "text": "**NEGATIVE · PLANNED**\n\nResponse iterator close fails\n\nExpected: The resource-owning workflow releases it at the specified exit.\n\nResult: Not run; proposed scenario.\n\nRule outcome: {\"original\": \"failed\", \"local_patch\": \"passed\"}\n\nLimits: Bounded local fixture; individual results do not establish all ASGI disconnect or repeated-cancellation behavior.",
       "color": "#ef83ae"
-    },
-    {
-      "id": "b638d73bdfa8aa5f",
-      "type": "group",
-      "x": -30,
-      "y": 825,
-      "width": 3370,
-      "height": 3730,
-      "label": "WORKFLOW-LIFECYCLE"
     }
   ],
   "edges": [
@@ -354,8 +347,10 @@
       "fromSide": "right",
       "toNode": "31a1ad818905cb51",
       "toSide": "left",
+      "fromEnd": "none",
       "toEnd": "none",
-      "color": "#53d9b0"
+      "color": "#53d9b0",
+      "label": "RECORDED"
     },
     {
       "id": "04b8bbc24e6b2d09",
@@ -363,8 +358,18 @@
       "fromSide": "right",
       "toNode": "704a9536684274e7",
       "toSide": "left",
+      "fromEnd": "none",
       "toEnd": "none",
-      "color": "#ef83ae"
+      "color": "#ef83ae",
+      "label": "PLANNED"
+    },
+    {
+      "id": "66e4715359d7a695",
+      "fromNode": "70eb1f53a3f8460b",
+      "toNode": "3ac100381c149ee8",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#263b54"
     },
     {
       "id": "85505ed495da725e",
@@ -372,8 +377,10 @@
       "fromSide": "right",
       "toNode": "106402bb60e9346f",
       "toSide": "left",
+      "fromEnd": "none",
       "toEnd": "none",
-      "color": "#53d9b0"
+      "color": "#53d9b0",
+      "label": "RECORDED"
     },
     {
       "id": "720269277c486537",
@@ -381,8 +388,10 @@
       "fromSide": "right",
       "toNode": "74acc3b9936cae13",
       "toSide": "left",
+      "fromEnd": "none",
       "toEnd": "none",
-      "color": "#ef83ae"
+      "color": "#ef83ae",
+      "label": "PLANNED"
     },
     {
       "id": "4585b7cd523a616d",
@@ -390,8 +399,10 @@
       "fromSide": "right",
       "toNode": "92a3518fdc5350de",
       "toSide": "left",
+      "fromEnd": "none",
       "toEnd": "none",
-      "color": "#53d9b0"
+      "color": "#53d9b0",
+      "label": "PLANNED"
     },
     {
       "id": "b572ed4e533450bf",
@@ -399,8 +410,18 @@
       "fromSide": "right",
       "toNode": "38e309e28911837f",
       "toSide": "left",
+      "fromEnd": "none",
       "toEnd": "none",
-      "color": "#ef83ae"
+      "color": "#ef83ae",
+      "label": "RECORDED"
+    },
+    {
+      "id": "455ec9d81ab7fc17",
+      "fromNode": "ac25c16584db048c",
+      "toNode": "8639211d3f92ac14",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#263b54"
     },
     {
       "id": "2b564570c5f67f6f",
@@ -408,8 +429,10 @@
       "fromSide": "right",
       "toNode": "fcc1bda2a2f111d2",
       "toSide": "left",
+      "fromEnd": "none",
       "toEnd": "none",
-      "color": "#53d9b0"
+      "color": "#53d9b0",
+      "label": "PLANNED"
     },
     {
       "id": "ec4cee1702c8bdf0",
@@ -417,8 +440,18 @@
       "fromSide": "right",
       "toNode": "5b90b99ce2e78096",
       "toSide": "left",
+      "fromEnd": "none",
       "toEnd": "none",
-      "color": "#ef83ae"
+      "color": "#ef83ae",
+      "label": "RECORDED"
+    },
+    {
+      "id": "f7292a1964b4f73d",
+      "fromNode": "8639211d3f92ac14",
+      "toNode": "3e46107c6da8277e",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#263b54"
     },
     {
       "id": "20ee78df5f7053a6",
@@ -426,8 +459,10 @@
       "fromSide": "right",
       "toNode": "08ca552c8d14cc6d",
       "toSide": "left",
+      "fromEnd": "none",
       "toEnd": "none",
-      "color": "#53d9b0"
+      "color": "#53d9b0",
+      "label": "PLANNED"
     },
     {
       "id": "687429fdf2a3e47f",
@@ -435,8 +470,18 @@
       "fromSide": "right",
       "toNode": "7c554b769ee0b792",
       "toSide": "left",
+      "fromEnd": "none",
       "toEnd": "none",
-      "color": "#ef83ae"
+      "color": "#ef83ae",
+      "label": "RECORDED"
+    },
+    {
+      "id": "c5f3997dba41cc34",
+      "fromNode": "3e46107c6da8277e",
+      "toNode": "7ebb1859891745d4",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#263b54"
     },
     {
       "id": "1f59a9c4c65bbaf8",
@@ -444,8 +489,10 @@
       "fromSide": "right",
       "toNode": "13591c7b05825d41",
       "toSide": "left",
+      "fromEnd": "none",
       "toEnd": "none",
-      "color": "#53d9b0"
+      "color": "#53d9b0",
+      "label": "RECORDED"
     },
     {
       "id": "4fc973823b66fdf3",
@@ -453,8 +500,18 @@
       "fromSide": "right",
       "toNode": "f33f07f0bfdb1ee7",
       "toSide": "left",
+      "fromEnd": "none",
       "toEnd": "none",
-      "color": "#ef83ae"
+      "color": "#ef83ae",
+      "label": "PLANNED"
+    },
+    {
+      "id": "d3c56e57f2c01599",
+      "fromNode": "7ebb1859891745d4",
+      "toNode": "72c85bb4ef5b812e",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#263b54"
     },
     {
       "id": "ccb60ae21ed850a9",
@@ -462,8 +519,10 @@
       "fromSide": "right",
       "toNode": "156e25eef6ac64bc",
       "toSide": "left",
+      "fromEnd": "none",
       "toEnd": "none",
-      "color": "#53d9b0"
+      "color": "#53d9b0",
+      "label": "RECORDED"
     },
     {
       "id": "89bc823f5b2e2be9",
@@ -471,8 +530,18 @@
       "fromSide": "right",
       "toNode": "a58d7b35772efcf9",
       "toSide": "left",
+      "fromEnd": "none",
       "toEnd": "none",
-      "color": "#ef83ae"
+      "color": "#ef83ae",
+      "label": "PLANNED"
+    },
+    {
+      "id": "c7d11b0cc660a6dd",
+      "fromNode": "72c85bb4ef5b812e",
+      "toNode": "4640350a5ee306ee",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#263b54"
     },
     {
       "id": "206baf05f4a51744",
@@ -480,8 +549,10 @@
       "fromSide": "right",
       "toNode": "24c1a3e097732608",
       "toSide": "left",
+      "fromEnd": "none",
       "toEnd": "none",
-      "color": "#53d9b0"
+      "color": "#53d9b0",
+      "label": "RECORDED"
     },
     {
       "id": "977fce885319014d",
@@ -489,8 +560,18 @@
       "fromSide": "right",
       "toNode": "7033259ed3d670a9",
       "toSide": "left",
+      "fromEnd": "none",
       "toEnd": "none",
-      "color": "#ef83ae"
+      "color": "#ef83ae",
+      "label": "PLANNED"
+    },
+    {
+      "id": "8f7e598d90efd038",
+      "fromNode": "4640350a5ee306ee",
+      "toNode": "e7c5f10b9ac801df",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#263b54"
     },
     {
       "id": "29891310f2fa7375",
@@ -498,8 +579,10 @@
       "fromSide": "right",
       "toNode": "6876646221d2c188",
       "toSide": "left",
+      "fromEnd": "none",
       "toEnd": "none",
-      "color": "#53d9b0"
+      "color": "#53d9b0",
+      "label": "PLANNED"
     },
     {
       "id": "1f160c169bdcbb39",
@@ -507,8 +590,18 @@
       "fromSide": "right",
       "toNode": "5fd16a7093670f88",
       "toSide": "left",
+      "fromEnd": "none",
       "toEnd": "none",
-      "color": "#ef83ae"
+      "color": "#ef83ae",
+      "label": "RECORDED"
+    },
+    {
+      "id": "e5c9439e7e190b95",
+      "fromNode": "e7c5f10b9ac801df",
+      "toNode": "9c2809d10e320a52",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#263b54"
     },
     {
       "id": "c139cd2709132dde",
@@ -516,8 +609,10 @@
       "fromSide": "right",
       "toNode": "07d353b69123b8f1",
       "toSide": "left",
+      "fromEnd": "none",
       "toEnd": "none",
-      "color": "#53d9b0"
+      "color": "#53d9b0",
+      "label": "RECORDED"
     },
     {
       "id": "d94019bdaf29016f",
@@ -525,8 +620,18 @@
       "fromSide": "right",
       "toNode": "1b1b1bfdd5a401a5",
       "toSide": "left",
+      "fromEnd": "none",
       "toEnd": "none",
-      "color": "#ef83ae"
+      "color": "#ef83ae",
+      "label": "PLANNED"
+    },
+    {
+      "id": "603ae2473d0038ff",
+      "fromNode": "9c2809d10e320a52",
+      "toNode": "94b252365e2741f4",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#263b54"
     },
     {
       "id": "a206a897ec0118f1",
@@ -534,8 +639,10 @@
       "fromSide": "right",
       "toNode": "741ef4029a68d61e",
       "toSide": "left",
+      "fromEnd": "none",
       "toEnd": "none",
-      "color": "#53d9b0"
+      "color": "#53d9b0",
+      "label": "RECORDED"
     },
     {
       "id": "8e7ff2cd53f8cfe5",
@@ -543,8 +650,10 @@
       "fromSide": "right",
       "toNode": "6ada8d8853d3a528",
       "toSide": "left",
+      "fromEnd": "none",
       "toEnd": "none",
-      "color": "#ef83ae"
+      "color": "#ef83ae",
+      "label": "PLANNED"
     }
   ]
 }

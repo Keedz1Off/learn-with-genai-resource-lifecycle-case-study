@@ -6,9 +6,9 @@
   "kind": "matrix rows",
   "scope": "Recorded scope only. Follow source rows for evidence, observed outcomes and limitations.",
   "view": "rule_scenarios",
-  "presentation_updated": "2026-12-05",
+  "presentation_updated": "2026-12-06",
   "repository_url": "https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study",
-  "legend": "Green = normal scenario; pink = negative scenario. Kind is independent of outcome. Dashed = planned/not executed. Gray containers = sections.",
+  "legend": "Green = normal scenario; pink = negative scenario. Kind is independent of outcome. Dashed = planned/unconfirmed. Thin links group related catalog entries.",
   "groups": [
     {
       "id": "HTTP-LIFECYCLE",
@@ -74,9 +74,9 @@
             {
               "id": "LG-HTTP-N",
               "kind": "normal",
-              "label": "Обычный HTTP-чат завершён; ресурсы освобождены",
+              "label": "Normal HTTP chat completes; resources released",
               "state": "recorded",
-              "expected": "Владеющий ресурсом workflow освобождает его на указанном выходе.",
+              "expected": "The resource-owning workflow releases it at the specified exit.",
               "result": "see_source_record",
               "evidence": [
                 {
@@ -88,14 +88,14 @@
                   "pointer": "/after_single_http"
                 }
               ],
-              "result_note": "См. записанный результат правила и исходные ограничения: {\"original\": {\"requests\": 1, \"status\": 200, \"normal_final_response\": true, \"active_request_tasks\": 0, \"app_close_calls\": 0, \"native_sql_usable\": true, \"worker_alive\": true}, \"local_patch\": {\"requests\": 1, \"status\": 200, \"normal_final_response\": true, \"app_close_counts_before_fixture_cleanup\": [1], \"native_connection_present\": false, \"native_sql_usable\": false, \"worker_alive\": false, \"release_assertion\": true, \"fixture_forced_closes\": 0, \"all_workers_stopped\": true, \"servers_stopped\": true, \"test_data_removed\": true, \"non_fixture_network_attempts\": 0}}"
+              "result_note": "Recorded result (see source limits): {\"original\": {\"requests\": 1, \"status\": 200, \"normal_final_response\": true, \"active_request_tasks\": 0, \"app_close_calls\": 0, \"native_sql_usable\": true, \"worker_alive\": true}, \"local_patch\": {\"requests\": 1, \"status\": 200, \"normal_final_response\": true, \"app_close_counts_before_fixture_cleanup\": [1], \"native_connection_present\": false, \"native_sql_usable\": false, \"worker_alive\": false, \"release_assertion\": true, \"fixture_forced_closes\": 0, \"all_workers_stopped\": true, \"servers_stopped\": true, \"test_data_removed\": true, \"non_fixture_network_attempts\": 0}}"
             },
             {
               "id": "LG-HTTP-X",
               "kind": "negative",
-              "label": "Прерывание HTTP-чата до завершения",
+              "label": "HTTP chat interrupted before completion",
               "state": "planned",
-              "expected": "Владеющий ресурсом workflow освобождает его на указанном выходе.",
+              "expected": "The resource-owning workflow releases it at the specified exit.",
               "result": "not_run"
             }
           ]
@@ -148,9 +148,9 @@
             {
               "id": "LG-NEXT-REQUEST-N",
               "kind": "normal",
-              "label": "Два обычных последовательных чата без нагрузки",
+              "label": "Two normal sequential chats without load",
               "state": "recorded",
-              "expected": "Владеющий ресурсом workflow освобождает его на указанном выходе.",
+              "expected": "The resource-owning workflow releases it at the specified exit.",
               "result": "see_source_record",
               "evidence": [
                 {
@@ -158,14 +158,14 @@
                   "pointer": "/unfixed_sequential_control"
                 }
               ],
-              "result_note": "См. записанный результат правила и исходные ограничения: {\"requests\": 2, \"both_normal_responses\": true, \"first_retained_before_next\": true, \"retained_connection_counts\": [1, 2], \"retained_sqlite_worker_counts\": [1, 2], \"in_transactions\": [false, false], \"http_connections_after_client_closed\": 0, \"conclusion\": \"No immediate failure of one next ordinary request observed; not a capacity or long-term availability result\"}"
+              "result_note": "Recorded result (see source limits): {\"requests\": 2, \"both_normal_responses\": true, \"first_retained_before_next\": true, \"retained_connection_counts\": [1, 2], \"retained_sqlite_worker_counts\": [1, 2], \"in_transactions\": [false, false], \"http_connections_after_client_closed\": 0, \"conclusion\": \"No immediate failure of one next ordinary request observed; not a capacity or long-term availability result\"}"
             },
             {
               "id": "LG-NEXT-REQUEST-X",
               "kind": "negative",
-              "label": "Повторные прерывания запросов",
+              "label": "Repeated request interruptions",
               "state": "planned",
-              "expected": "Владеющий ресурсом workflow освобождает его на указанном выходе.",
+              "expected": "The resource-owning workflow releases it at the specified exit.",
               "result": "not_run"
             }
           ]
@@ -217,17 +217,17 @@
             {
               "id": "LG-REG-01-N",
               "kind": "normal",
-              "label": "Успешная сборка workflow",
+              "label": "Successful workflow construction",
               "state": "planned",
-              "expected": "Владеющий ресурсом workflow освобождает его на указанном выходе.",
+              "expected": "The resource-owning workflow releases it at the specified exit.",
               "result": "not_run"
             },
             {
               "id": "LG-REG-01-X",
               "kind": "negative",
-              "label": "Ошибка builder до выделения соединения",
+              "label": "Builder fails before connection allocation",
               "state": "recorded",
-              "expected": "Владеющий ресурсом workflow освобождает его на указанном выходе.",
+              "expected": "The resource-owning workflow releases it at the specified exit.",
               "result": "see_source_record",
               "evidence": [
                 {
@@ -244,7 +244,7 @@
                   "url": "https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/changes.patch"
                 }
               ],
-              "result_note": "См. записанный результат правила и исходные ограничения: {\"original\": \"passed\", \"local_patch\": \"passed\"}"
+              "result_note": "Recorded result (see source limits): {\"original\": \"passed\", \"local_patch\": \"passed\"}"
             }
           ]
         },
@@ -290,17 +290,17 @@
             {
               "id": "LG-REG-02-N",
               "kind": "normal",
-              "label": "Обычное завершение workflow",
+              "label": "Normal workflow completion",
               "state": "planned",
-              "expected": "Владеющий ресурсом workflow освобождает его на указанном выходе.",
+              "expected": "The resource-owning workflow releases it at the specified exit.",
               "result": "not_run"
             },
             {
               "id": "LG-REG-02-X",
               "kind": "negative",
-              "label": "Отмена workflow после выделения соединения",
+              "label": "Workflow cancelled after connection allocation",
               "state": "recorded",
-              "expected": "Владеющий ресурсом workflow освобождает его на указанном выходе.",
+              "expected": "The resource-owning workflow releases it at the specified exit.",
               "result": "see_source_record",
               "evidence": [
                 {
@@ -317,7 +317,7 @@
                   "url": "https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/changes.patch"
                 }
               ],
-              "result_note": "См. записанный результат правила и исходные ограничения: {\"original\": \"failed\", \"local_patch\": \"passed\"}"
+              "result_note": "Recorded result (see source limits): {\"original\": \"failed\", \"local_patch\": \"passed\"}"
             }
           ]
         },
@@ -363,17 +363,17 @@
             {
               "id": "LG-REG-03-N",
               "kind": "normal",
-              "label": "Успешная компиляция графа",
+              "label": "Successful graph compilation",
               "state": "planned",
-              "expected": "Владеющий ресурсом workflow освобождает его на указанном выходе.",
+              "expected": "The resource-owning workflow releases it at the specified exit.",
               "result": "not_run"
             },
             {
               "id": "LG-REG-03-X",
               "kind": "negative",
-              "label": "Ошибка компиляции после выделения соединения",
+              "label": "Compilation fails after connection allocation",
               "state": "recorded",
-              "expected": "Владеющий ресурсом workflow освобождает его на указанном выходе.",
+              "expected": "The resource-owning workflow releases it at the specified exit.",
               "result": "see_source_record",
               "evidence": [
                 {
@@ -390,7 +390,7 @@
                   "url": "https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/changes.patch"
                 }
               ],
-              "result_note": "См. записанный результат правила и исходные ограничения: {\"original\": \"failed\", \"local_patch\": \"passed\"}"
+              "result_note": "Recorded result (see source limits): {\"original\": \"failed\", \"local_patch\": \"passed\"}"
             }
           ]
         },
@@ -436,9 +436,9 @@
             {
               "id": "LG-REG-04-N",
               "kind": "normal",
-              "label": "Явное закрытие потока освобождает соединение",
+              "label": "Explicit stream close releases connection",
               "state": "recorded",
-              "expected": "Владеющий ресурсом workflow освобождает его на указанном выходе.",
+              "expected": "The resource-owning workflow releases it at the specified exit.",
               "result": "see_source_record",
               "evidence": [
                 {
@@ -455,14 +455,14 @@
                   "url": "https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/changes.patch"
                 }
               ],
-              "result_note": "См. записанный результат правила и исходные ограничения: {\"original\": \"failed\", \"local_patch\": \"passed\"}"
+              "result_note": "Recorded result (see source limits): {\"original\": \"failed\", \"local_patch\": \"passed\"}"
             },
             {
               "id": "LG-REG-04-X",
               "kind": "negative",
-              "label": "Исключение при явном закрытии потока",
+              "label": "Exception during explicit stream close",
               "state": "planned",
-              "expected": "Владеющий ресурсом workflow освобождает его на указанном выходе.",
+              "expected": "The resource-owning workflow releases it at the specified exit.",
               "result": "not_run"
             }
           ]
@@ -509,9 +509,9 @@
             {
               "id": "LG-REG-05-N",
               "kind": "normal",
-              "label": "Внутренний поток закрыт до соединения",
+              "label": "Inner stream closes before the connection",
               "state": "recorded",
-              "expected": "Владеющий ресурсом workflow освобождает его на указанном выходе.",
+              "expected": "The resource-owning workflow releases it at the specified exit.",
               "result": "see_source_record",
               "evidence": [
                 {
@@ -528,14 +528,14 @@
                   "url": "https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/changes.patch"
                 }
               ],
-              "result_note": "См. записанный результат правила и исходные ограничения: {\"original\": \"failed\", \"local_patch\": \"passed\"}"
+              "result_note": "Recorded result (see source limits): {\"original\": \"failed\", \"local_patch\": \"passed\"}"
             },
             {
               "id": "LG-REG-05-X",
               "kind": "negative",
-              "label": "Сбой внутреннего закрытия потока",
+              "label": "Inner stream close fails",
               "state": "planned",
-              "expected": "Владеющий ресурсом workflow освобождает его на указанном выходе.",
+              "expected": "The resource-owning workflow releases it at the specified exit.",
               "result": "not_run"
             }
           ]
@@ -582,9 +582,9 @@
             {
               "id": "LG-REG-06-N",
               "kind": "normal",
-              "label": "Возобновление после контролируемого interrupt",
+              "label": "Resume after controlled interruption",
               "state": "recorded",
-              "expected": "Владеющий ресурсом workflow освобождает его на указанном выходе.",
+              "expected": "The resource-owning workflow releases it at the specified exit.",
               "result": "see_source_record",
               "evidence": [
                 {
@@ -601,14 +601,14 @@
                   "url": "https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/changes.patch"
                 }
               ],
-              "result_note": "См. записанный результат правила и исходные ограничения: {\"original\": \"failed\", \"local_patch\": \"passed\"}"
+              "result_note": "Recorded result (see source limits): {\"original\": \"failed\", \"local_patch\": \"passed\"}"
             },
             {
               "id": "LG-REG-06-X",
               "kind": "negative",
-              "label": "Повторная отмена при возобновлении",
+              "label": "Repeated cancellation during resume",
               "state": "planned",
-              "expected": "Владеющий ресурсом workflow освобождает его на указанном выходе.",
+              "expected": "The resource-owning workflow releases it at the specified exit.",
               "result": "not_run"
             }
           ]
@@ -655,17 +655,17 @@
             {
               "id": "LG-REG-07-N",
               "kind": "normal",
-              "label": "Узел workflow завершился штатно",
+              "label": "Workflow node completes normally",
               "state": "planned",
-              "expected": "Владеющий ресурсом workflow освобождает его на указанном выходе.",
+              "expected": "The resource-owning workflow releases it at the specified exit.",
               "result": "not_run"
             },
             {
               "id": "LG-REG-07-X",
               "kind": "negative",
-              "label": "Исключение внутри узла workflow",
+              "label": "Exception inside a workflow node",
               "state": "recorded",
-              "expected": "Владеющий ресурсом workflow освобождает его на указанном выходе.",
+              "expected": "The resource-owning workflow releases it at the specified exit.",
               "result": "see_source_record",
               "evidence": [
                 {
@@ -682,7 +682,7 @@
                   "url": "https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/changes.patch"
                 }
               ],
-              "result_note": "См. записанный результат правила и исходные ограничения: {\"original\": \"failed\", \"local_patch\": \"passed\"}"
+              "result_note": "Recorded result (see source limits): {\"original\": \"failed\", \"local_patch\": \"passed\"}"
             }
           ]
         },
@@ -728,9 +728,9 @@
             {
               "id": "LG-REG-08-N",
               "kind": "normal",
-              "label": "Обычное завершение освобождает соединение",
+              "label": "Normal completion releases connection",
               "state": "recorded",
-              "expected": "Владеющий ресурсом workflow освобождает его на указанном выходе.",
+              "expected": "The resource-owning workflow releases it at the specified exit.",
               "result": "see_source_record",
               "evidence": [
                 {
@@ -747,14 +747,14 @@
                   "url": "https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/changes.patch"
                 }
               ],
-              "result_note": "См. записанный результат правила и исходные ограничения: {\"original\": \"failed\", \"local_patch\": \"passed\"}"
+              "result_note": "Recorded result (see source limits): {\"original\": \"failed\", \"local_patch\": \"passed\"}"
             },
             {
               "id": "LG-REG-08-X",
               "kind": "negative",
-              "label": "Отмена на границе нормального завершения",
+              "label": "Cancellation at the normal completion boundary",
               "state": "planned",
-              "expected": "Владеющий ресурсом workflow освобождает его на указанном выходе.",
+              "expected": "The resource-owning workflow releases it at the specified exit.",
               "result": "not_run"
             }
           ]
@@ -801,9 +801,9 @@
             {
               "id": "LG-REG-09-N",
               "kind": "normal",
-              "label": "Закрытие response iterator закрывает workflow",
+              "label": "Response iterator close closes the workflow",
               "state": "recorded",
-              "expected": "Владеющий ресурсом workflow освобождает его на указанном выходе.",
+              "expected": "The resource-owning workflow releases it at the specified exit.",
               "result": "see_source_record",
               "evidence": [
                 {
@@ -820,14 +820,14 @@
                   "url": "https://github.com/Keedz1Off/learn-with-genai-resource-lifecycle-case-study/blob/59ea74ee36db31da912d2afbe49af924fcb83cdc/changes.patch"
                 }
               ],
-              "result_note": "См. записанный результат правила и исходные ограничения: {\"original\": \"failed\", \"local_patch\": \"passed\"}"
+              "result_note": "Recorded result (see source limits): {\"original\": \"failed\", \"local_patch\": \"passed\"}"
             },
             {
               "id": "LG-REG-09-X",
               "kind": "negative",
-              "label": "Ошибка при закрытии response iterator",
+              "label": "Response iterator close fails",
               "state": "planned",
-              "expected": "Владеющий ресурсом workflow освобождает его на указанном выходе.",
+              "expected": "The resource-owning workflow releases it at the specified exit.",
               "result": "not_run"
             }
           ]
@@ -835,7 +835,8 @@
       ]
     }
   ],
-  "catalog_sha256": "aea307fd8c58ea3fb24c196573222121415e81d0b6fbe7727b08b9ebf2ea9994",
+  "presentation_language": "en",
+  "catalog_sha256": "cca5fc861360bc790e2ff547a947cfd6578f0eaaf42020d07d23505a68a43c4d",
   "rule_count": 11,
   "scenario_view_count": 22
 }
